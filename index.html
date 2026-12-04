@@ -1,1 +1,542 @@
 
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nativski Academy — Английский с сертифицированными носителями из США, UK и Канады онлайн</title>
+    <meta name="description" content="Онлайн-школа Nativski Academy: уроки разговорного английского и подготовка к IELTS, TOEFL, GRE с реальными носителями языка. Преподаватели из США, Британии и Канады (со знанием русского языка и без). Гарантия балла по договору.">
+    <meta name="keywords" content="Nativski, нативски, английский с носителем онлайн, репетитор носитель английского москва, подготовка к ielts с носителем, русскоговорящий носитель английского языка, speaking club онлайн">
+    
+    <meta property="og:title" content="Nativski Academy | Английский с реальными носителями">
+    <meta property="og:description" content="Уроки разговорной речи, Speaking Club и подготовка к IELTS/TOEFL/GRE. Выберите носителя со знанием русского или 100% погружение!">
+    <meta property="og:url" content="https://nativski.pro">
+    <meta property="og:type" content="website">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Nativski Academy",
+      "url": "https://nativski.pro",
+      "description": "Онлайн-школа английского языка с носителями из США, Великобритании и Канады. Подготовка к IELTS, TOEFL, GRE и разговорная практика.",
+      "areaServed": ["Москва", "Санкт-Петербург", "Россия", "Казахстан", "Беларусь"],
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "990",
+        "highPrice": "2490",
+        "priceCurrency": "RUB"
+      }
+    }
+    </script>
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, .font-heading { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white pb-20 md:pb-0">
+
+    <!-- Promo Banner -->
+    <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white px-4 py-2.5 text-center text-xs sm:text-sm font-medium relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+            <span class="bg-white/20 px-2 py-0.5 rounded text-[11px] font-extrabold uppercase tracking-wider">🎉 Nativski Promo</span>
+            <span>Скидка <strong>до 35%</strong> на пакеты + <strong>1 месяц Speaking Club в подарок!</strong></span>
+            <a href="#booking" class="underline font-bold hover:text-indigo-100 ml-1">Зафиксировать скидку →</a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-sky-400 via-indigo-500 to-purple-500 flex items-center justify-center font-extrabold text-xl text-slate-950 shadow-lg shadow-indigo-500/20">
+                    N
+                </div>
+                <div>
+                    <span class="font-heading font-extrabold text-xl tracking-tight text-white block leading-none">Nativski<span class="text-sky-400">.</span></span>
+                    <span class="text-[11px] text-slate-400 font-medium">Academy of Native English</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#teachers" class="hover:text-white transition">Преподаватели</a>
+                <a href="#programs" class="hover:text-white transition">Программы</a>
+                <a href="#exams" class="hover:text-white transition">IELTS / TOEFL / GRE</a>
+                <a href="#milestones" class="hover:text-white transition">Гарантия Milestones</a>
+                <a href="#pricing" class="hover:text-white transition">Цены</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="https://t.me/" target="_blank" class="hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-xs font-semibold text-sky-400 transition border border-slate-800">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                    <span>Telegram</span>
+                </a>
+                <a href="#booking" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold shadow-lg shadow-indigo-600/30 transition">
+                    Пробный урок
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-10 pb-16 lg:pt-20 lg:pb-28">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-indigo-600/15 blur-[140px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-semibold text-sky-400">
+                        <span>🇺🇸 🇬🇧 🇨🇦</span>
+                        <span>Строго сертифицированные носители языка</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
+                        Свободный английский и сдача <span class="gradient-text">IELTS / TOEFL</span> с реальными носителями
+                    </h1>
+
+                    <p class="text-lg text-slate-300 leading-relaxed max-w-2xl">
+                        В <strong>Nativski Academy</strong> преподают только репетиторы из США, Великобритании и Канады. Боитесь ступора? Выберите носителя, который <strong>понимает и говорит по-русски</strong>, или выберите 100% погружение!
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-3 pt-2 text-sm text-slate-200">
+                        <div class="flex items-center gap-2.5 bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-emerald-400 text-lg font-bold">✓</span>
+                            <span><strong>Выбор за вами:</strong> носители с русским или без</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-emerald-400 text-lg font-bold">✓</span>
+                            <span><strong>Гарантия Milestones:</strong> фиксируем балл в договоре</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-emerald-400 text-lg font-bold">✓</span>
+                            <span><strong>Упор на речь:</strong> 80% времени говорите вы</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-emerald-400 text-lg font-bold">✓</span>
+                            <span><strong>Оплата РФ и СНГ:</strong> СБП, МИР, Т-Банк, Сбер</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                        <a href="#booking" class="px-8 py-4 rounded-xl bg-gradient-to-r from-indigo-600 via-indigo-500 to-sky-500 hover:from-indigo-500 hover:to-sky-400 text-white font-bold text-center shadow-xl shadow-indigo-500/25 transition transform hover:-translate-y-0.5">
+                            Записаться на диагностику + Пробный урок
+                        </a>
+                        <a href="#teachers" class="px-6 py-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 font-semibold border border-slate-700 text-center transition">
+                            Послушать акценты учителей
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                        <div class="absolute -top-3.5 right-6 bg-emerald-500 text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wide">
+                            Гарантия результата
+                        </div>
+                        <h3 class="text-xl font-bold mb-1">Подберите преподавателя Nativski за 1 минуту</h3>
+                        <p class="text-xs text-slate-400 mb-6">Ответьте на 2 вопроса и зафиксируйте скидку 35%</p>
+
+                        <form id="heroLeadForm" onsubmit="handleLeadSubmit(event)" class="space-y-4">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">1. Ваша главная цель:</label>
+                                <select class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
+                                    <option>Свободный разговорный английский (Speaking & Fluency)</option>
+                                    <option>Подготовка к IELTS (Academic / General на 7.0–8.5)</option>
+                                    <option>Подготовка к TOEFL / GRE для релокации и вузов</option>
+                                    <option>Английский для IT и работы в международных компаниях</option>
+                                    <option>Разговорный клуб (Speaking Club)</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">2. Преподаватель должен знать русский?</label>
+                                <select class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
+                                    <option>Да, нужен носитель со знанием русского языка</option>
+                                    <option>Нет, хочу 100% только английский (полное погружение)</option>
+                                    <option>Посоветуйте на пробном уроке</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">3. Ваш контакт (Telegram / WhatsApp / Телефон):</label>
+                                <input type="text" required placeholder="@username или +7 (999) 000-00-00" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500">
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition">
+                                Получить подборку учителей + Скидку 35%
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Trust Banner -->
+    <div class="py-6 bg-slate-900/60 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400">
+            <span class="font-semibold text-slate-300">Принимаем все способы оплаты без комиссий:</span>
+            <div class="flex flex-wrap items-center gap-4 sm:gap-6 font-bold text-slate-200">
+                <span class="bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700">СБП</span>
+                <span class="bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700 text-emerald-400">МИР</span>
+                <span class="bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700 text-yellow-400">Т-Банк</span>
+                <span class="bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700 text-green-400">Сбер</span>
+                <span class="bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700">Зарубежные карты (Visa/Mastercard)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Teachers Section -->
+    <section id="teachers" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+                <div>
+                    <span class="text-sky-400 font-semibold text-xs sm:text-sm uppercase tracking-wider">Голосовые карточки Nativski</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Послушайте акцент вашего будущего учителя</h2>
+                </div>
+
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterTeachers('all')" class="filter-btn active px-4 py-2.5 rounded-xl bg-indigo-600 text-white text-xs font-bold transition" data-filter="all">
+                        Все преподаватели
+                    </button>
+                    <button onclick="filterTeachers('ru')" class="filter-btn px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold transition border border-slate-800" data-filter="ru">
+                        🇷🇺 Говорят по-русски
+                    </button>
+                    <button onclick="filterTeachers('en-only')" class="filter-btn px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs font-bold transition border border-slate-800" data-filter="en-only">
+                        🔥 100% English Only
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8" id="teachersGrid">
+                
+                <!-- Teacher 1 -->
+                <div class="teacher-card bg-slate-900 rounded-3xl border border-slate-800 p-6 flex flex-col justify-between" data-lang="ru">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-2xl">
+                                    🇺🇸
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg">Michael Ross</h3>
+                                    <p class="text-xs text-slate-400">Бостон, США • Опыт 8 лет</p>
+                                </div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-semibold">
+                                Русский B1
+                            </span>
+                        </div>
+
+                        <div class="bg-slate-950 p-3 rounded-2xl border border-slate-800 mb-4 flex items-center gap-3">
+                            <button onclick="playVoiceDemo(this)" class="w-9 h-9 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white flex items-center justify-center text-xs font-bold shrink-0 transition">
+                                ▶
+                            </button>
+                            <div class="flex-1">
+                                <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+                                    <span>Аудио-визитка (Boston Accent)</span>
+                                    <span>0:15</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="voice-progress bg-indigo-500 h-full w-0 transition-all duration-300"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-300 mb-4 leading-relaxed">
+                            Специалист по разговорной речи и TOEFL / GRE. Помогает преодолеть языковой барьер с первого занятия.
+                        </p>
+                    </div>
+                    <a href="#booking" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-indigo-600 text-center text-sm font-semibold transition">
+                        Записаться к Майклу
+                    </a>
+                </div>
+
+                <!-- Teacher 2 -->
+                <div class="teacher-card bg-slate-900 rounded-3xl border border-slate-800 p-6 flex flex-col justify-between" data-lang="en-only">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-14 h-14 rounded-2xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-2xl">
+                                    🇬🇧
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg">Charlotte Wright</h3>
+                                    <p class="text-xs text-slate-400">Лондон, Великобритания • 11 лет</p>
+                                </div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 text-xs font-semibold">
+                                100% English
+                            </span>
+                        </div>
+
+                        <div class="bg-slate-950 p-3 rounded-2xl border border-slate-800 mb-4 flex items-center gap-3">
+                            <button onclick="playVoiceDemo(this)" class="w-9 h-9 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white flex items-center justify-center text-xs font-bold shrink-0 transition">
+                                ▶
+                            </button>
+                            <div class="flex-1">
+                                <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+                                    <span>Аудио-визитка (British RP Accent)</span>
+                                    <span>0:18</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="voice-progress bg-indigo-500 h-full w-0 transition-all duration-300"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-300 mb-4 leading-relaxed">
+                            Senior экзаменатор по IELTS Academic (цели 7.5 – 8.5) и бизнес-английскому. Ставит чистое британское произношение.
+                        </p>
+                    </div>
+                    <a href="#booking" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-indigo-600 text-center text-sm font-semibold transition">
+                        Записаться к Шарлотте
+                    </a>
+                </div>
+
+                <!-- Teacher 3 -->
+                <div class="teacher-card bg-slate-900 rounded-3xl border border-slate-800 p-6 flex flex-col justify-between" data-lang="ru">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-14 h-14 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-2xl">
+                                    🇨🇦
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-lg">David Kowalski</h3>
+                                    <p class="text-xs text-slate-400">Торонто, Канада • Опыт 6 лет</p>
+                                </div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-semibold">
+                                Русский B2
+                            </span>
+                        </div>
+
+                        <div class="bg-slate-950 p-3 rounded-2xl border border-slate-800 mb-4 flex items-center gap-3">
+                            <button onclick="playVoiceDemo(this)" class="w-9 h-9 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white flex items-center justify-center text-xs font-bold shrink-0 transition">
+                                ▶
+                            </button>
+                            <div class="flex-1">
+                                <div class="flex justify-between text-[11px] text-slate-400 mb-1">
+                                    <span>Аудио-визитка (Toronto Accent)</span>
+                                    <span>0:14</span>
+                                </div>
+                                <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                    <div class="voice-progress bg-indigo-500 h-full w-0 transition-all duration-300"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="text-sm text-slate-300 mb-4 leading-relaxed">
+                            Ведущий Nativski Speaking Club и специалист по снятию языкового барьера. Идеален для уровней Elementary и Intermediate.
+                        </p>
+                    </div>
+                    <a href="#booking" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-indigo-600 text-center text-sm font-semibold transition">
+                        Записаться к Дэвиду
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-slate-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-indigo-400 font-semibold text-xs sm:text-sm uppercase tracking-wider">Тарифы Nativski</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Честная стоимость уроков с реальными носителями</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-900 rounded-3xl border border-slate-800 p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold">Speaking Старт</h3>
+                        <p class="text-xs text-slate-400 mt-1">Индивидуально с носителем (50 мин)</p>
+                        <div class="my-6">
+                            <span class="text-xs text-slate-500 line-through block">3 200 ₽ / урок</span>
+                            <span class="text-4xl font-extrabold text-white">2 490 ₽</span>
+                            <span class="text-slate-400 text-xs"> / урок</span>
+                        </div>
+                        <ul class="space-y-3 text-xs text-slate-300 mb-8">
+                            <li>✓ Пакеты по 8 или 16 уроков</li>
+                            <li>✓ Преподаватель из США/UK/Канады на выбор</li>
+                            <li>✓ Персональные материалы и словарь в подарок</li>
+                            <li>✓ Перенос занятий за 12 часов без сгорания</li>
+                        </ul>
+                    </div>
+                    <a href="#booking" class="block w-full py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-center font-semibold text-xs transition">
+                        Выбрать Speaking Старт
+                    </a>
+                </div>
+
+                <div class="bg-slate-900 rounded-3xl border-2 border-emerald-500 p-8 flex flex-col justify-between relative shadow-2xl shadow-emerald-500/10">
+                    <div class="absolute -top-3.5 right-6 bg-emerald-500 text-slate-950 text-[11px] font-extrabold px-3 py-1 rounded-full uppercase">
+                        Скидка 35% + Подарки
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold">IELTS / TOEFL / Интенсив</h3>
+                        <p class="text-xs text-slate-400 mt-1">Подготовка к экзамену + Speaking под ключ</p>
+                        <div class="my-6">
+                            <span class="text-xs text-slate-500 line-through block">3 500 ₽ / урок</span>
+                            <span class="text-4xl font-extrabold text-emerald-400">2 190 ₽</span>
+                            <span class="text-slate-400 text-xs"> / урок</span>
+                        </div>
+                        <ul class="space-y-3 text-xs text-slate-300 mb-8">
+                            <li>✓ <strong>Гарантия балла по договору</strong></li>
+                            <li>✓ <strong>1 месяц Speaking Club бесплатно</strong></li>
+                            <li>✓ Проверка эссе и симуляции экзамена</li>
+                            <li>✓ Заморозка абонемента на время поездок</li>
+                        </ul>
+                    </div>
+                    <a href="#booking" class="block w-full py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-center font-extrabold text-xs transition">
+                        Забронировать со скидкой 35%
+                    </a>
+                </div>
+
+                <div class="bg-slate-900 rounded-3xl border border-slate-800 p-8 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold">Speaking Club</h3>
+                        <p class="text-xs text-slate-400 mt-1">Разговорные встречи в мини-группах (60 мин)</p>
+                        <div class="my-6">
+                            <span class="text-xs text-slate-500 line-through block">1 500 ₽ / встреча</span>
+                            <span class="text-4xl font-extrabold text-white">990 ₽</span>
+                            <span class="text-slate-400 text-xs"> / встреча</span>
+                        </div>
+                        <ul class="space-y-3 text-xs text-slate-300 mb-8">
+                            <li>✓ До 6 участников одного уровня в группе</li>
+                            <li>✓ Модератор — коренной американец или британец</li>
+                            <li>✓ Список лексики и вопросов перед встречей</li>
+                            <li>✓ Дебаты и разборы актуальных тем</li>
+                        </ul>
+                    </div>
+                    <a href="#booking" class="block w-full py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-center font-semibold text-xs transition">
+                        Купить абонемент в Клуб
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="py-20 bg-slate-950 border-t border-slate-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-5xl font-extrabold mb-4">
+                Заговорите на английском с <span class="gradient-text">Nativski</span>
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base mb-10 max-w-xl mx-auto">
+                Запишитесь на 30-минутную диагностику. Определим ваш уровень и зафиксируем праздничную скидку 35%.
+            </p>
+
+            <div class="bg-slate-900 p-8 rounded-3xl border border-slate-800 max-w-xl mx-auto text-left shadow-2xl">
+                <form onsubmit="handleLeadSubmit(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-400 mb-1">Ваше имя</label>
+                        <input type="text" required placeholder="Александр" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-400 mb-1">Telegram, WhatsApp или Телефон</label>
+                        <input type="text" required placeholder="@username или +7 (999) 000-00-00" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase text-slate-400 mb-1">Город / Часовой пояс</label>
+                        <input type="text" placeholder="Москва (МСК)" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-indigo-500 text-sm">
+                    </div>
+                    <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-indigo-600 to-sky-500 hover:from-indigo-500 hover:to-sky-400 text-white font-bold shadow-xl shadow-indigo-500/20 transition text-sm">
+                        Записаться на пробный урок со скидкой 35%
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-12 text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between gap-6">
+            <div>
+                <p class="font-bold text-slate-300 text-sm mb-2">Nativski Academy (nativski.pro)</p>
+                <p>Онлайн-школа английского языка с носителями из США, Великобритании и Канады.</p>
+            </div>
+            <div class="sm:text-right">
+                <p>© 2025 Nativski Academy. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Dock -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur-lg border-t border-slate-800 p-3 flex gap-2">
+        <a href="https://t.me/" target="_blank" class="flex-1 py-3 rounded-xl bg-slate-900 text-sky-400 border border-slate-700 flex items-center justify-center gap-1.5 font-bold text-xs">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+            <span>Telegram</span>
+        </a>
+        <a href="#booking" class="flex-1 py-3 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-xs shadow-lg shadow-indigo-600/30">
+            ⚡ Пробный урок (-35%)
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        function filterTeachers(category) {
+            const cards = document.querySelectorAll('.teacher-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove('bg-slate-900', 'text-slate-300', 'border', 'border-slate-800');
+                    btn.classList.add('bg-indigo-600', 'text-white');
+                } else {
+                    btn.classList.remove('bg-indigo-600', 'text-white');
+                    btn.classList.add('bg-slate-900', 'text-slate-300', 'border', 'border-slate-800');
+                }
+            });
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.lang === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function playVoiceDemo(btn) {
+            const card = btn.closest('.teacher-card');
+            const progress = card.querySelector('.voice-progress');
+            if (btn.innerText === '▶') {
+                btn.innerText = '⏸';
+                progress.style.width = '100%';
+                setTimeout(() => {
+                    btn.innerText = '▶';
+                    progress.style.width = '0%';
+                }, 4000);
+            } else {
+                btn.innerText = '▶';
+                progress.style.width = '0%';
+            }
+        }
+
+        function handleLeadSubmit(e) {
+            e.preventDefault();
+            alert('Спасибо за заявку в Nativski Academy! Мы свяжемся с вами в Telegram/WhatsApp в течение 15 минут.');
+            e.target.reset();
+        }
+    </script>
+</body>
+</html>

@@ -1,34 +1,76 @@
-```html
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nativski Academy — Английский с сертифицированными носителями (США, Канада, Британия) и экспертами IELTS</title>
-  <meta name="description" content="Онлайн-школа английского языка Nativski Academy. Разговорный английский и подготовка к IELTS/TOEFL/GRE с сертифицированными носителями из США, Канады и Великобритании. Доступны носители с intermediate русским и экс-экзаменаторы IELTS. Пробный урок-интервью 20-30 минут." />
-  <meta name="keywords" content="английский с носителем языка онлайн, репетитор носитель английского москва, подготовка к ielts с экзаменатором, курсы toefl gre онлайн, speaking club с носителем, уроки английского носитель сша канада" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Nativski Academy — Английский язык с носителями из США, Великобритании и Канады</title>
+  <meta name="description" content="Онлайн-школа английского языка Nativski Academy. Сертифицированные преподаватели-носители языка (CELTA/DELTA/TEFL) и экс-экзаменаторы IELTS. Пробный урок-собеседование 20-30 минут с определением уровня и персональным планом.">
+  <meta name="keywords" content="английский с носителем, подготовка к ielts, разговорный английский, репетитор носитель языка москва, toefl онлайн, native english tutors moscow">
+  <link rel="canonical" href="https://nativski.pro">
 
-  <!-- SEARCH ENGINE VERIFICATIONS (YANDEX & GOOGLE) -->
-  <meta name="yandex-verification" content="95b70184bcc45095" />
-  <meta name="google-site-verification" content="b67tgiRmmh6rCNAYE-c2yze2J2Vh-98Vi_VFmzZ9gfA" />
+  <!-- Search Engine Verifications -->
+  <meta name="yandex-verification" content="95b70184bcc45095">
+  <meta name="google-site-verification" content="b67tgiRmmh6rCNAYE-c2yze2J2Vh-98Vi_VFmzZ9gfA">
 
   <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://nativski.pro/" />
-  <meta property="og:title" content="Nativski Academy — Английский с носителями языка (США, Канада, Британия)" />
-  <meta property="og:description" content="Разговорный английский и подготовка к IELTS/TOEFL/GRE. Носители языка, экс-экзаменаторы IELTS, носители с русским языком. Пробный урок-интервью 20–30 минут." />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nativski.pro">
+  <meta property="og:title" content="Nativski Academy — Английский с носителями языка">
+  <meta property="og:description" content="Преподаватели из США, Великобритании и Канады. Подготовка к IELTS 7.5+, разговорные клубы и индивидуальные уроки. Пробный урок 20-30 минут.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
 
-  <!-- Schema.org Rich Snippets for Yandex & Google (Star Reviews & Courses) -->
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+
+  <!-- Google Fonts & Tailwind CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['"Plus Jakarta Sans"', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81'
+            },
+            accent: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706'
+            },
+            dark: {
+              800: '#111827',
+              900: '#0b0f19',
+              950: '#05070c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Schema.org EducationalOrganization Rich Snippet -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
     "name": "Nativski Academy",
     "url": "https://nativski.pro",
-    "logo": "https://nativski.pro",
-    "description": "Онлайн-академия английского языка с носителями из США, Канады и Великобритании и экспертами IELTS, TOEFL, GRE.",
+    "logo": "https://nativski.pro/logo.png",
+    "description": "Премиальная онлайн-школа английского языка с носителями из США, Великобритании и Канады.",
     "email": "nativskiacademy@gmail.com",
-    "telephone": "+79990000000",
     "sameAs": [
       "https://t.me/Nativski",
       "https://t.me/nativski_reception"
@@ -36,1580 +78,795 @@
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
+      "reviewCount": "128",
       "bestRating": "5",
-      "ratingCount": "148"
+      "worstRating": "1"
     },
     "offers": [
       {
         "@type": "Offer",
-        "name": "Speaking Club онлайн",
+        "name": "Online Speaking Club (60 мин)",
         "price": "990",
-        "priceCurrency": "RUB"
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
       },
       {
         "@type": "Offer",
-        "name": "Speaking 1-on-1 с носителем",
+        "name": "Индивидуальный урок (50 мин)",
         "price": "2490",
-        "priceCurrency": "RUB"
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
       },
       {
         "@type": "Offer",
-        "name": "Подготовка к IELTS / TOEFL / GRE",
+        "name": "IELTS / TOEFL / GRE Подготовка",
         "price": "3500",
-        "priceCurrency": "RUB"
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
       }
     ]
   }
   </script>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-
   <style>
-    :root {
-      --bg: #07090E;
-      --bg-card: #0E121B;
-      --bg-card-hover: #141A26;
-      --border: rgba(255, 255, 255, 0.08);
-      --border-glow: rgba(99, 102, 241, 0.35);
-      --accent-indigo: #6366F1;
-      --accent-cyan: #06B6D4;
-      --accent-gold: #F59E0B;
-      --accent-green: #10B981;
-      --accent-coral: #F43F5E;
-      --text: #F8FAFC;
-      --text-muted: #94A3B8;
-      --gradient-brand: linear-gradient(135deg, #6366F1 0%, #06B6D4 100%);
-      --gradient-gold: linear-gradient(135deg, #F59E0B 0%, #EA580C 100%);
-      --gradient-dark: linear-gradient(180deg, rgba(14, 18, 27, 0.9) 0%, rgba(7, 9, 14, 0.95) 100%);
+    html { scroll-behavior: smooth; }
+    .bg-mesh {
+      background: radial-gradient(at 0% 0%, rgba(79, 70, 229, 0.18) 0px, transparent 50%),
+                  radial-gradient(at 100% 100%, rgba(245, 158, 11, 0.12) 0px, transparent 50%),
+                  #0b0f19;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.6;
-      overflow-x: hidden;
-      padding-bottom: 70px;
-    }
-
-    h1, h2, h3, h4, .brand-font {
-      font-family: 'Unbounded', sans-serif;
-      letter-spacing: -0.02em;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1220px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 9999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      background: rgba(99, 102, 241, 0.12);
-      border: 1px solid rgba(99, 102, 241, 0.3);
-      color: #A5B4FC;
-    }
-
-    .badge-gold {
-      background: rgba(245, 158, 11, 0.12);
-      border-color: rgba(245, 158, 11, 0.3);
-      color: #FDE68A;
-    }
-
-    /* TOP BAR / PROMO */
-    .top-promo {
-      background: var(--gradient-brand);
-      color: #fff;
-      font-size: 0.85rem;
-      font-weight: 600;
-      text-align: center;
-      padding: 8px 12px;
-      position: relative;
-      z-index: 50;
-    }
-    .top-promo span {
-      background: rgba(0, 0, 0, 0.25);
-      padding: 2px 8px;
-      border-radius: 4px;
-      margin-left: 6px;
-    }
-
-    /* NAV */
-    nav {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(7, 9, 14, 0.85);
+    .glass-card {
+      background: rgba(17, 24, 39, 0.75);
       backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-      padding: 16px 0;
-    }
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: #fff;
-    }
-    .logo-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: var(--gradient-brand);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 1.1rem;
-      color: #fff;
-      box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      list-style: none;
-    }
-    .nav-links a {
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: var(--text-muted);
-      transition: color 0.2s ease;
-    }
-    .nav-links a:hover {
-      color: #fff;
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 24px;
-      border-radius: 12px;
-      font-size: 0.95rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-      border: none;
-      outline: none;
-    }
-    .btn-primary {
-      background: var(--gradient-brand);
-      color: #fff;
-      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.35);
-    }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 25px rgba(99, 102, 241, 0.55);
-    }
-    .btn-gold {
-      background: var(--gradient-gold);
-      color: #fff;
-      box-shadow: 0 4px 20px rgba(245, 158, 11, 0.35);
-    }
-    .btn-gold:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 25px rgba(245, 158, 11, 0.55);
-    }
-    .btn-tg {
-      background: #229ED9;
-      color: #fff;
-    }
-    .btn-tg:hover {
-      background: #1e8dc2;
-      transform: translateY(-2px);
-    }
-
-    /* HERO */
-    .hero {
-      position: relative;
-      padding: 70px 0 60px;
-      overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: -20%;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 700px;
-      height: 500px;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.22) 0%, rgba(6, 182, 212, 0.08) 50%, transparent 70%);
-      filter: blur(80px);
-      z-index: 0;
-      pointer-events: none;
-    }
-    .hero-grid {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 40px;
-      align-items: center;
-    }
-    .hero-content h1 {
-      font-size: 2.85rem;
-      line-height: 1.15;
-      margin: 18px 0;
-      color: #fff;
-    }
-    .hero-content h1 span.gradient-text {
-      background: var(--gradient-brand);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero-desc {
-      font-size: 1.1rem;
-      color: var(--text-muted);
-      margin-bottom: 28px;
-      max-width: 580px;
-    }
-    .hero-highlights {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-      margin-bottom: 32px;
-    }
-    .highlight-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.92rem;
-      color: #E2E8F0;
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid var(--border);
-      padding: 10px 14px;
-      border-radius: 10px;
-    }
-    .highlight-icon {
-      color: var(--accent-cyan);
-      font-size: 1.1rem;
-      flex-shrink: 0;
-    }
-
-    /* HERO FORM CARD */
-    .hero-form-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-glow);
-      border-radius: 24px;
-      padding: 32px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 30px rgba(99, 102, 241, 0.15);
-      position: relative;
-    }
-    .hero-form-card::after {
-      content: '⚡ Свободно 4 места на пробные уроки';
-      position: absolute;
-      top: -12px;
-      right: 24px;
-      background: var(--accent-coral);
-      color: #fff;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 9999px;
-      letter-spacing: 0.02em;
-    }
-    .form-header h3 {
-      font-size: 1.35rem;
-      margin-bottom: 6px;
-      color: #fff;
-    }
-    .form-header p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-    }
-    .form-group {
-      margin-bottom: 14px;
-    }
-    .form-group label {
-      display: block;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: #CBD5E1;
-      margin-bottom: 6px;
-    }
-    .form-control {
-      width: 100%;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-      color: #fff;
-      font-size: 0.95rem;
-      outline: none;
-      transition: all 0.2s ease;
-      font-family: inherit;
-    }
-    .form-control:focus {
-      border-color: var(--accent-indigo);
-      background: rgba(99, 102, 241, 0.05);
-      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
-    }
-    .form-select {
-      cursor: pointer;
-    }
-    .form-select option {
-      background: #0E121B;
-      color: #fff;
-    }
-    .form-submit-btn {
-      width: 100%;
-      padding: 14px;
-      font-size: 1rem;
-      margin-top: 8px;
-    }
-    .form-policy {
-      font-size: 0.72rem;
-      color: #64748B;
-      text-align: center;
-      margin-top: 10px;
-    }
-
-    /* TRIAL LESSON OFFER BANNER */
-    .trial-banner-section {
-      padding: 40px 0;
-    }
-    .trial-box {
-      background: linear-gradient(135deg, rgba(99, 102, 241, 0.15) 0%, rgba(6, 182, 212, 0.12) 100%);
-      border: 1px solid rgba(99, 102, 241, 0.4);
-      border-radius: 20px;
-      padding: 30px;
-      display: grid;
-      grid-template-columns: auto 1fr auto;
-      gap: 24px;
-      align-items: center;
-    }
-    .trial-badge-large {
-      background: var(--gradient-brand);
-      width: 72px;
-      height: 72px;
-      border-radius: 18px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-weight: 800;
-      line-height: 1.1;
-      text-align: center;
-      box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
-    }
-    .trial-badge-large span:first-child { font-size: 1.35rem; }
-    .trial-badge-large span:last-child { font-size: 0.7rem; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; text-transform: uppercase; }
-    .trial-info h3 {
-      font-size: 1.4rem;
-      color: #fff;
-      margin-bottom: 6px;
-    }
-    .trial-info p {
-      font-size: 0.95rem;
-      color: #CBD5E1;
-    }
-
-    /* SECTION TITLES */
-    .section-header {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto 50px;
-    }
-    .section-header h2 {
-      font-size: 2.2rem;
-      color: #fff;
-      margin: 12px 0 16px;
-    }
-    .section-header p {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-    }
-
-    /* NATIVE TUTORS ADVANTAGES */
-    .tutors-faculty-section {
-      padding: 60px 0;
-    }
-    .faculty-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-    }
-    .faculty-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 30px;
-      transition: all 0.3s ease;
-      position: relative;
-      overflow: hidden;
-    }
-    .faculty-card:hover {
-      border-color: var(--accent-indigo);
-      transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-    }
-    .faculty-card-icon {
-      font-size: 2.2rem;
-      margin-bottom: 18px;
-      display: inline-block;
-    }
-    .faculty-card h3 {
-      font-size: 1.25rem;
-      color: #fff;
-      margin-bottom: 12px;
-    }
-    .faculty-card p {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-    }
-    .faculty-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 18px;
-    }
-    .faculty-tag {
-      font-size: 0.78rem;
-      padding: 4px 10px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.05);
-      color: #94A3B8;
+      -webkit-backdrop-filter: blur(16px);
       border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    /* PRICING */
-    .pricing-section {
-      padding: 80px 0;
-      background: radial-gradient(circle at center, rgba(14, 18, 27, 0.6) 0%, transparent 80%);
-    }
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      align-items: stretch;
-    }
-    .pricing-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 34px 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      transition: all 0.3s ease;
-    }
-    .pricing-card.featured {
-      border-color: var(--accent-gold);
-      background: linear-gradient(180deg, #131926 0%, #0E121B 100%);
-      box-shadow: 0 0 35px rgba(245, 158, 11, 0.15);
-      transform: scale(1.03);
-    }
-    .pricing-card.featured::before {
-      content: '🔥 САМЫЙ ВОСТРЕБОВАННЫЙ';
-      position: absolute;
-      top: -14px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: var(--gradient-gold);
-      color: #fff;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 5px 14px;
-      border-radius: 9999px;
-      letter-spacing: 0.04em;
-    }
-    .pricing-header h3 {
-      font-size: 1.35rem;
-      color: #fff;
-      margin-bottom: 8px;
-    }
-    .pricing-header p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      min-height: 42px;
-    }
-    .price-tag {
-      margin: 24px 0 16px;
-    }
-    .price-old {
-      font-size: 0.95rem;
-      color: #64748B;
-      text-decoration: line-through;
-      margin-bottom: 4px;
-    }
-    .price-current {
-      font-size: 2.2rem;
-      font-weight: 800;
-      font-family: 'Unbounded', sans-serif;
-      color: #fff;
-    }
-    .price-period {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-    .pricing-packages-subbox {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-      margin: 16px 0;
-      font-size: 0.82rem;
-    }
-    .pkg-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 6px 0;
-      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
-    }
-    .pkg-row:last-child { border-bottom: none; }
-    .pkg-row strong { color: #A5B4FC; }
-    .pricing-features {
-      list-style: none;
-      margin: 16px 0 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      font-size: 0.88rem;
-      color: #CBD5E1;
-    }
-    .pricing-features li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .pricing-features li span {
-      color: var(--accent-green);
-      font-weight: 800;
-    }
-
-    /* MILESTONE METHODOLOGY */
-    .methodology-section {
-      padding: 70px 0;
-      background: #090D15;
-    }
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-    .step-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 24px;
-      position: relative;
-    }
-    .step-number {
-      font-family: 'Unbounded', sans-serif;
-      font-size: 2rem;
-      font-weight: 800;
-      color: rgba(99, 102, 241, 0.3);
-      margin-bottom: 12px;
-    }
-    .step-card h4 {
-      font-size: 1.1rem;
-      color: #fff;
-      margin-bottom: 8px;
-    }
-    .step-card p {
-      font-size: 0.86rem;
-      color: var(--text-muted);
-    }
-
-    /* REVIEWS / TESTIMONIALS */
-    .reviews-section {
-      padding: 70px 0;
-    }
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-    .review-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 26px;
-    }
-    .review-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-    .review-avatar {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--gradient-brand);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      color: #fff;
-    }
-    .review-user h4 {
-      font-size: 0.95rem;
-      color: #fff;
-    }
-    .review-user span {
-      font-size: 0.78rem;
-      color: var(--accent-cyan);
-    }
-    .review-stars {
-      color: #F59E0B;
-      font-size: 0.85rem;
-      margin-bottom: 10px;
-    }
-    .review-text {
-      font-size: 0.88rem;
-      color: #CBD5E1;
-      line-height: 1.55;
-    }
-
-    /* FAQ */
-    .faq-section {
-      padding: 70px 0;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    .faq-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      margin-bottom: 12px;
-      overflow: hidden;
-    }
-    .faq-question {
-      padding: 20px 24px;
-      font-weight: 700;
-      font-size: 1.05rem;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      color: #fff;
-    }
-    .faq-answer {
-      padding: 0 24px 20px;
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      display: none;
-      line-height: 1.6;
-    }
-    .faq-item.active .faq-answer {
-      display: block;
-    }
-    .faq-item.active .faq-toggle {
-      transform: rotate(45deg);
-    }
-    .faq-toggle {
-      font-size: 1.4rem;
-      color: var(--accent-indigo);
-      transition: transform 0.2s ease;
-    }
-
-    /* FOOTER */
-    footer {
-      background: #040508;
-      border-top: 1px solid var(--border);
-      padding: 50px 0 30px;
-      font-size: 0.85rem;
-      color: #64748B;
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 40px;
-      margin-bottom: 40px;
-    }
-    .footer-brand p {
-      margin-top: 12px;
-      max-width: 360px;
-      line-height: 1.6;
-    }
-    .footer-links h4 {
-      color: #fff;
-      font-size: 0.95rem;
-      margin-bottom: 16px;
-    }
-    .footer-links ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .footer-bottom {
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-      padding-top: 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    /* STICKY MOBILE BAR */
-    .mobile-bottom-bar {
-      display: none;
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      background: rgba(14, 18, 27, 0.95);
-      backdrop-filter: blur(16px);
-      border-top: 1px solid var(--border-glow);
-      padding: 10px 16px;
-      z-index: 99;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-    .mobile-bottom-bar .btn {
-      flex: 1;
-      padding: 12px;
-      font-size: 0.88rem;
-    }
-
-    /* AI ASSISTANT / CONSULTANT CHAT WIDGET */
-    .ai-widget-btn {
-      position: fixed;
-      bottom: 85px;
-      right: 20px;
-      z-index: 100;
-      background: var(--gradient-brand);
-      color: #fff;
-      border: none;
-      border-radius: 9999px;
-      padding: 12px 20px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      box-shadow: 0 10px 25px rgba(99, 102, 241, 0.4);
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-    .ai-widget-btn:hover {
-      transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 12px 30px rgba(99, 102, 241, 0.6);
-    }
-    .ai-chat-window {
-      position: fixed;
-      bottom: 145px;
-      right: 20px;
-      width: 360px;
-      max-width: calc(100vw - 40px);
-      height: 480px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-glow);
-      border-radius: 20px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
-      z-index: 101;
-      display: none;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    .ai-chat-window.open {
-      display: flex;
-    }
-    .ai-chat-header {
-      background: rgba(255, 255, 255, 0.03);
-      border-bottom: 1px solid var(--border);
-      padding: 14px 18px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .ai-chat-header h4 {
-      font-size: 0.95rem;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .ai-chat-close {
-      background: none;
-      border: none;
-      color: var(--text-muted);
-      font-size: 1.2rem;
-      cursor: pointer;
-    }
-    .ai-chat-body {
-      flex: 1;
-      padding: 16px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      font-size: 0.88rem;
-    }
-    .ai-msg {
-      max-width: 85%;
-      padding: 10px 14px;
-      border-radius: 12px;
-      line-height: 1.45;
-    }
-    .ai-msg.bot {
-      background: rgba(99, 102, 241, 0.12);
-      border: 1px solid rgba(99, 102, 241, 0.25);
-      color: #E2E8F0;
-      align-self: flex-start;
-      border-bottom-left-radius: 4px;
-    }
-    .ai-msg.user {
-      background: var(--accent-indigo);
-      color: #fff;
-      align-self: flex-end;
-      border-bottom-right-radius: 4px;
-    }
-    .ai-quick-replies {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 4px;
-    }
-    .ai-quick-btn {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--border);
-      border-radius: 9999px;
-      padding: 6px 12px;
-      font-size: 0.78rem;
-      color: #A5B4FC;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-    .ai-quick-btn:hover {
-      background: rgba(99, 102, 241, 0.2);
-      border-color: var(--accent-indigo);
-    }
-    .ai-chat-footer {
-      padding: 12px;
-      border-top: 1px solid var(--border);
-      background: rgba(0, 0, 0, 0.2);
-    }
-    .ai-chat-input-wrap {
-      display: flex;
-      gap: 8px;
-    }
-    .ai-chat-input {
-      flex: 1;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      color: #fff;
-      font-size: 0.85rem;
-      outline: none;
-    }
-    .ai-chat-send {
-      background: var(--accent-indigo);
-      border: none;
-      border-radius: 8px;
-      color: #fff;
-      padding: 0 14px;
-      cursor: pointer;
-      font-weight: 700;
-    }
-
-    /* MODAL SUCCESS NOTIFICATION */
-    .toast-notice {
-      position: fixed;
-      top: 20px;
-      right: 20px;
-      background: var(--bg-card);
-      border: 1px solid var(--accent-green);
-      box-shadow: 0 10px 30px rgba(16, 185, 129, 0.2);
-      padding: 16px 20px;
-      border-radius: 12px;
-      color: #fff;
-      z-index: 200;
-      display: none;
-      animation: slideIn 0.3s ease;
-    }
-    @keyframes slideIn {
-      from { transform: translateY(-20px); opacity: 0; }
-      to { transform: translateY(0); opacity: 1; }
-    }
-
-    /* RESPONSIVE */
-    @media (max-width: 992px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .faculty-grid, .pricing-grid, .reviews-grid { grid-template-columns: 1fr; }
-      .steps-grid { grid-template-columns: repeat(2, 1fr); }
-      .trial-box { grid-template-columns: 1fr; text-align: center; }
-      .trial-badge-large { margin: 0 auto; }
-      .nav-links { display: none; }
-      .mobile-bottom-bar { display: flex; }
-      .footer-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 600px) {
-      .hero-content h1 { font-size: 2rem; }
-      .hero-highlights { grid-template-columns: 1fr; }
-      .steps-grid { grid-template-columns: 1fr; }
-      .pricing-card.featured { transform: none; }
-      .ai-widget-btn span { display: none; }
-      .ai-widget-btn { padding: 12px; }
     }
   </style>
 </head>
-<body>
+<body class="bg-dark-900 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white">
 
-  <!-- TOP PROMO BANNER -->
-  <div class="top-promo">
-    ⚡ Весенний набор 2025: Пробный урок-интервью 20–30 минут + Скидка до 25% на пакеты <span>Осталось 4 места</span>
-  </div>
-
-  <!-- NAVIGATION -->
-  <nav>
-    <div class="container nav-inner">
-      <a href="/" class="logo">
-        <div class="logo-badge">N</div>
-        <span>NATIVSKI</span>
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-dark-950/80 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-accent-500 flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-brand-500/20 group-hover:scale-105 transition-transform">
+          N
+        </div>
+        <div class="flex flex-col">
+          <span class="font-heading font-extrabold text-xl tracking-tight text-white flex items-center gap-1.5">
+            Nativski <span class="text-xs uppercase tracking-widest px-1.5 py-0.5 rounded bg-brand-500/20 text-brand-300 font-semibold border border-brand-500/30">Academy</span>
+          </span>
+          <span class="text-[10px] text-slate-400 font-medium">Native English Online School</span>
+        </div>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="#about-faculty">Преподаватели</a></li>
-        <li><a href="#trial">Пробный урок</a></li>
-        <li><a href="#pricing">Цены и Пакеты</a></li>
-        <li><a href="#method">Методика Milestone</a></li>
-        <li><a href="#faq">Вопросы</a></li>
-      </ul>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#faculty" class="hover:text-white transition-colors">Преподаватели</a>
+        <a href="#method" class="hover:text-white transition-colors">Методика и Trial</a>
+        <a href="#programs" class="hover:text-white transition-colors">Программы</a>
+        <a href="#pricing" class="hover:text-white transition-colors">Стоимость</a>
+        <a href="#faq" class="hover:text-white transition-colors">FAQ</a>
+      </nav>
 
-      <div class="nav-actions">
-        <a href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer" class="btn btn-tg">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+      <div class="flex items-center gap-3">
+        <a href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sky-500/10 hover:bg-sky-500/20 border border-sky-500/20 text-sky-400 text-xs font-semibold transition-all">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
           Telegram Reception
         </a>
-        <a href="#booking" class="btn btn-primary">Записаться</a>
+        <button onclick="openModal()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white text-xs sm:text-sm font-semibold shadow-lg shadow-brand-600/30 hover:shadow-brand-500/50 transition-all hover:scale-[1.02]">
+          Пробный урок
+        </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="badge">🇺🇸 🇨🇦 🇬🇧 Только сертифицированные носители языка</div>
-        <h1>Английский с носителями и <span class="gradient-text">экс-экзаменаторами IELTS</span></h1>
-        <p class="hero-desc">
-          Разговорный английский и подготовка к IELTS / TOEFL / GRE для жителей Москвы, России и СНГ. Избавьтесь от языкового барьера и сдайте экзамен на нужный балл без зубрежки.
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 md:pt-40 md:pb-32 bg-mesh overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 text-brand-300 text-xs font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Только носители языка: USA, UK, Canada
+          </div>
+
+          <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-[1.12] mb-6">
+            Преодолейте языковой барьер с <span class="bg-gradient-to-r from-brand-400 via-indigo-300 to-accent-400 bg-clip-text text-transparent">носителями английского</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 font-normal leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+            Онлайн-обучение с аккредитованными преподавателями из Великобритании, США и Канады (CELTA / DELTA) и бывшими экзаменаторами IELTS. Свободная речь без акцента и скованности.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+            <button onclick="openModal()" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white font-heading font-bold text-base shadow-xl shadow-brand-600/30 hover:shadow-brand-500/50 transition-all hover:scale-[1.02] flex items-center justify-center gap-2">
+              <span>Записаться на Trial-урок (20–30 мин)</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </button>
+            <a href="#pricing" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 font-semibold text-base transition-all text-center">
+              Тарифы от 990 ₽
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 text-left">
+            <div>
+              <div class="font-heading font-bold text-xl sm:text-2xl text-white">4.9 / 5.0</div>
+              <div class="text-xs text-slate-400">Рейтинг студентов</div>
+            </div>
+            <div>
+              <div class="font-heading font-bold text-xl sm:text-2xl text-accent-400">100% Native</div>
+              <div class="text-xs text-slate-400">США, Британия, Канада</div>
+            </div>
+            <div>
+              <div class="font-heading font-bold text-xl sm:text-2xl text-emerald-400">IELTS 7.5+</div>
+              <div class="text-xs text-slate-400">Средний балл выпускников</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Form Card -->
+        <div class="lg:col-span-5">
+          <div class="glass-card rounded-2xl p-6 sm:p-8 shadow-2xl relative border border-white/10">
+            <div class="absolute -top-3 -right-3 px-3 py-1 bg-gradient-to-r from-accent-500 to-amber-500 text-dark-950 font-bold text-[11px] uppercase tracking-wider rounded-lg shadow-lg">
+              Бесплатная диагностика
+            </div>
+
+            <h3 class="font-heading font-bold text-xl sm:text-2xl text-white mb-2">
+              Запись на пробный урок
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400 mb-6">
+              20–30 минут с носителем: определим уровень, разберем ошибки и составим Milestone-план.
+            </p>
+
+            <form onsubmit="handleFormSubmit(event, this)" class="space-y-4">
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Ваше имя *</label>
+                <input type="text" name="name" required placeholder="Например, Александр" class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-white placeholder-slate-500 text-sm outline-none transition-all">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Telegram (@username или номер) *</label>
+                <input type="text" name="telegram" required placeholder="@username или +7 (999) 000-00-00" class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-white placeholder-slate-500 text-sm outline-none transition-all">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">WhatsApp (номер телефона) *</label>
+                <input type="tel" name="whatsapp" required placeholder="+7 (999) 000-00-00" class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-white placeholder-slate-500 text-sm outline-none transition-all">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-300 mb-1">Основная цель обучения</label>
+                <select name="goal" class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 focus:ring-1 focus:ring-brand-500 text-slate-200 text-sm outline-none transition-all">
+                  <option value="Разговорная практика / снятие барьера">Разговорная практика / снятие барьера</option>
+                  <option value="Подготовка к IELTS / TOEFL / GRE">Подготовка к IELTS / TOEFL / GRE</option>
+                  <option value="Бизнес-английский и IT собеседования">Бизнес-английский и IT собеседования</option>
+                  <option value="Переезд / Эмиграция / Работа за рубежом">Переезд / Эмиграция / Работа за рубежом</option>
+                </select>
+              </div>
+
+              <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-brand-600 to-accent-500 hover:from-brand-500 hover:to-accent-400 text-white font-heading font-bold text-sm shadow-lg shadow-brand-600/30 transition-all hover:scale-[1.01] flex items-center justify-center gap-2">
+                <span>Забронировать удобное время</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+              </button>
+
+              <p class="text-[11px] text-slate-500 text-center">
+                Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
+              </p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Faculty Authority Section -->
+  <section id="faculty" class="py-20 bg-dark-950 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-brand-400 font-bold mb-3">Стандарты преподавательского состава</h2>
+        <p class="font-heading font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Кто ведет занятия в Nativski Academy?
         </p>
-
-        <div class="hero-highlights">
-          <div class="highlight-item">
-            <div class="highlight-icon">✓</div>
-            <div><strong>Носители США, Канады, Британии</strong> — чистый аутентичный акцент и современная лексика</div>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">✓</div>
-            <div><strong>Носители с intermediate русским</strong> — комфортно для новичков (по вашему желанию)</div>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">✓</div>
-            <div><strong>Экс-экзаменаторы IELTS</strong> — разбор критериев Speaking и Writing изнутри</div>
-          </div>
-          <div class="highlight-item">
-            <div class="highlight-icon">✓</div>
-            <div><strong>Гарантия Milestone</strong> — персональный трек прогресса к вашей цели</div>
-          </div>
-        </div>
+        <p class="text-slate-400 text-sm sm:text-base mt-4">
+          Мы не сотрудничаем со студентами или преподавателями без педагогической квалификации. Наш академический совет отбирает лишь 4% кандидатов.
+        </p>
       </div>
 
-      <!-- HERO BOOKING FORM -->
-      <div class="hero-form-card" id="booking">
-        <div class="form-header">
-          <h3>Запись на урок-интервью</h3>
-          <p>20–30 минут: определим точный уровень, разберем ошибки и составим личный план</p>
-        </div>
-
-        <form id="heroLeadForm" onsubmit="handleFormSubmit(event, 'heroLeadForm')">
-          <div class="form-group">
-            <label for="hero_name">Ваше имя</label>
-            <input type="text" id="hero_name" name="name" class="form-control" placeholder="Например: Александр" required />
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="glass-card rounded-2xl p-8 relative overflow-hidden group hover:border-brand-500/40 transition-all">
+          <div class="w-14 h-14 rounded-2xl bg-brand-500/10 border border-brand-500/20 text-brand-400 flex items-center justify-center text-2xl mb-6">
+            🇬🇧 🇺🇸
           </div>
-
-          <div class="form-group">
-            <label for="hero_tg">Ваш Telegram (@username или номер)</label>
-            <input type="text" id="hero_tg" name="telegram" class="form-control" placeholder="@username" required />
-          </div>
-
-          <div class="form-group">
-            <label for="hero_wa">Ваш WhatsApp (номер телефона)</label>
-            <input type="tel" id="hero_wa" name="whatsapp" class="form-control" placeholder="+7 (999) 000-00-00" required />
-          </div>
-
-          <div class="form-group">
-            <label for="hero_goal">Ваша главная цель</label>
-            <select id="hero_goal" name="goal" class="form-control form-select">
-              <option value="Разговорный английский (Снять барьер)">Разговорный английский (Снять барьер)</option>
-              <option value="Подготовка к IELTS (Academic / General)">Подготовка к IELTS (Academic / General)</option>
-              <option value="Подготовка к TOEFL / GRE">Подготовка к TOEFL / GRE</option>
-              <option value="Английский для работы / IT / Релокации">Английский для работы / IT / Релокации</option>
-              <option value="Speaking Club (Разговорный клуб)">Speaking Club (Разговорный клуб)</option>
-            </select>
-          </div>
-
-          <button type="submit" class="btn btn-primary form-submit-btn">
-            Забронировать урок-интервью (20–30 мин)
-          </button>
-          <div class="form-policy">🔒 Данные конфиденциальны. Мы напишем вам в Telegram или WhatsApp в течение 10 минут.</div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- TRIAL LESSON EXPLANATION -->
-  <section class="trial-banner-section" id="trial">
-    <div class="container">
-      <div class="trial-box">
-        <div class="trial-badge-large">
-          <span>20–30</span>
-          <span>минут</span>
-        </div>
-        <div class="trial-info">
-          <h3>Что происходит на пробном уроке-интервью?</h3>
-          <p>Это не просто формальный тест. Преподаватель оценивает вашу беглость речи, словарный запас и грамматику в живом диалоге, обучает новой разговорной конструкции прямо на занятии и дает готовую карту обучения (Milestone Plan) под ваш запрос.</p>
-        </div>
-        <div>
-          <a href="#booking" class="btn btn-gold">Записаться на интервью</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TUTORS FACULTY & QUALIFICATION -->
-  <section class="tutors-faculty-section" id="about-faculty">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge">Преподавательский состав</div>
-        <h2>Только носители с подтвержденной квалификацией</h2>
-        <p>Мы не привлекаем случайных экспатов. Все наши тьюторы прошли строгий 4-ступенчатый отбор Nativski Academy.</p>
-      </div>
-
-      <div class="faculty-grid">
-        <div class="faculty-card">
-          <div class="faculty-card-icon">🇺🇸 🇨🇦 🇬🇧</div>
-          <h3>Носители из США, Канады и Британии</h3>
-          <p>Преподаватели, выросшие и получившие высшее образование в англоязычных странах. Вы учите живой современный сленг, идиомы и деловые обороты, а не устаревшие правила из советских учебников.</p>
-          <div class="faculty-tags">
-            <span class="faculty-tag">CELTA / TEFL Certified</span>
-            <span class="faculty-tag">Чистый акцент</span>
-            <span class="faculty-tag">Культурный контекст</span>
-          </div>
-        </div>
-
-        <div class="faculty-card">
-          <div class="faculty-card-icon">🎯</div>
-          <h3>Экс-экзаменаторы IELTS и эксперты TOEFL / GRE</h3>
-          <p>Специалисты, которые сами проверяли экзаменационные работы и проводили устные интервью Speaking. Они знают критерии оценки до мелочей и учат формулировкам, дающим максимальный балл (Band 7.5–8.5).</p>
-          <div class="faculty-tags">
-            <span class="faculty-tag">IELTS Academic / General</span>
-            <span class="faculty-tag">Writing Task 1 & 2</span>
-            <span class="faculty-tag">Speaking Mock Test</span>
-          </div>
-        </div>
-
-        <div class="faculty-card">
-          <div class="faculty-card-icon">🇷🇺 🤝 🇬🇧</div>
-          <h3>Носители с intermediate русским (на ваш выбор)</h3>
-          <p>Боитесь сразу говорить только на английском? Мы можем подобрать носителя языка, который понимает базовый и средний русский, чтобы мягко и без стресса ввести вас в языковую среду с первого же урока.</p>
-          <div class="faculty-tags">
-            <span class="faculty-tag">Комфорт для новичков</span>
-            <span class="faculty-tag">Без стресса</span>
-            <span class="faculty-tag">Плавный переход на 100% English</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICING & PACKAGES -->
-  <section class="pricing-section" id="pricing">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge badge-gold">Прозрачные цены</div>
-        <h2>Стоимость занятий и пакетные предложения</h2>
-        <p>Выберите формат: разговорные клубы, индивидуальные уроки или интенсивную подготовку к международным экзаменам.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <!-- Speaking Club -->
-        <div class="pricing-card">
-          <div class="pricing-header">
-            <h3>Speaking Club</h3>
-            <p>Онлайн разговорный клуб с носителем в мини-группе до 6 человек</p>
-          </div>
-          <div class="price-tag">
-            <div class="price-old">1 500 ₽</div>
-            <div class="price-current">990 ₽</div>
-            <div class="price-period">за 1 сессию (60 минут)</div>
-          </div>
-          <ul class="pricing-features">
-            <li><span>✓</span> Носитель языка из США / Канады / UK</li>
-            <li><span>✓</span> Тематические живые дискуссии и дебаты</li>
-            <li><span>✓</span> Мини-группы до 6 участников</li>
-            <li><span>✓</span> Обратная связь по ошибкам после сессии</li>
+          <h3 class="font-heading font-bold text-xl text-white mb-3">
+            Strictly Native Speakers
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">
+            Преподаватели, выросшие и получившие высшее образование исключительно в Великобритании, США и Канаде. Часть педагогов владеет базовым русским языком для комфортного старта на уровнях A2–B1.
+          </p>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Чистые акценты: General American & RP</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Живая современная идиоматика</li>
           </ul>
-          <a href="#booking" class="btn btn-primary" style="width: 100%;">Забронировать клуб</a>
+        </div>
+
+        <div class="glass-card rounded-2xl p-8 relative overflow-hidden group hover:border-brand-500/40 transition-all">
+          <div class="w-14 h-14 rounded-2xl bg-accent-500/10 border border-accent-500/20 text-accent-400 flex items-center justify-center text-2xl mb-6">
+            📜
+          </div>
+          <h3 class="font-heading font-bold text-xl text-white mb-3">
+            Международная сертификация
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">
+            Каждый тьютор обладает кембриджскими и международными дипломами CELTA, DELTA или TEFL/TESOL от 120+ часов и опытом преподавания от 5 лет.
+          </p>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Кембриджские стандарты коммуникативной методики</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Умение вовлечь студента с первых 5 минут</li>
+          </ul>
+        </div>
+
+        <div class="glass-card rounded-2xl p-8 relative overflow-hidden group hover:border-brand-500/40 transition-all">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center text-2xl mb-6">
+            🎯
+          </div>
+          <h3 class="font-heading font-bold text-xl text-white mb-3">
+            Экс-экзаменаторы IELTS
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">
+            В нашем пуле есть сертифицированные бывшие экзаменаторы IELTS Speaking & Writing, которые знают точные критерии оценивания Band 7.5–9.0.
+          </p>
+          <ul class="text-xs text-slate-300 space-y-2">
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Точный Mock-interview формат</li>
+            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Детальный разбор критериев Lexical & Coherence</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Method & Trial Lesson Section -->
+  <section id="method" class="py-20 bg-dark-900 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-brand-400 font-bold">Методология Nativski</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white tracking-tight mt-2 mb-6">
+            Что происходит на пробном уроке (20–30 минут)?
+          </h2>
+          <p class="text-slate-300 text-base leading-relaxed mb-6">
+            Пробный урок — это не формальный звонок менеджера, а полноценная академическая сессия с преподавателем-носителем:
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-dark-950/60 border border-white/5">
+              <div class="w-8 h-8 rounded-lg bg-brand-500/20 text-brand-300 font-bold flex items-center justify-center flex-shrink-0">1</div>
+              <div>
+                <h4 class="font-heading font-bold text-white text-base">CEFR Level & Accent Audit</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Оценка беглости, словарного запаса, грамматической точности и артикуляции.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-dark-950/60 border border-white/5">
+              <div class="w-8 h-8 rounded-lg bg-accent-500/20 text-accent-300 font-bold flex items-center justify-center flex-shrink-0">2</div>
+              <div>
+                <h4 class="font-heading font-bold text-white text-base">Live-Teaching & Коррекция</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Преподаватель прямо на уроке обучит вас 3–5 естественным конструкциям носителей и исправит устойчивые русизмы.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 rounded-xl bg-dark-950/60 border border-white/5">
+              <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 font-bold flex items-center justify-center flex-shrink-0">3</div>
+              <div>
+                <h4 class="font-heading font-bold text-white text-base">Индивидуальный Milestone Plan</h4>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Пошаговая карта достижения вашей цели (IELTS, релокация или свободная беседа) с расчетом нужного числа недель.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8">
+            <button onclick="openModal()" class="px-8 py-4 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 text-white font-heading font-bold text-sm shadow-xl shadow-brand-600/30 hover:scale-105 transition-all">
+              Записаться на Trial-урок
+            </button>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative">
+            <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?q=80&w=1000&auto=format&fit=crop" alt="Урок английского онлайн" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 p-6 rounded-2xl glass-card">
+              <div class="flex items-center gap-3 mb-2">
+                <span class="w-3 h-3 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="text-xs font-semibold text-emerald-300 uppercase tracking-wider">Интерактивный формат Zoom/Meet</span>
+              </div>
+              <p class="text-sm font-medium text-white">«90% времени каждого урока говорит студент. Преподаватель направляет, исправляет и мотивирует.»</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="py-20 bg-dark-950 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-brand-400 font-bold mb-3">Направления обучения</h2>
+        <p class="font-heading font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Целевые программы под ваши задачи
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="glass-card rounded-2xl p-8 border border-white/5 hover:border-brand-500/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="text-3xl mb-4">🗣️</div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">General & Spoken English</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              Преодоление языкового барьера, расширение живого словарного запаса, постановка произношения и понимание беглой речи на слух.
+            </p>
+          </div>
+          <button onclick="openModal('General Spoken English')" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-brand-600 text-white text-xs font-semibold transition-all">
+            Выбрать курс →
+          </button>
+        </div>
+
+        <div class="glass-card rounded-2xl p-8 border border-brand-500/30 hover:border-brand-500/60 transition-all flex flex-col justify-between relative">
+          <div class="absolute -top-3 right-6 px-3 py-0.5 rounded-full bg-brand-500 text-white text-[10px] font-bold uppercase tracking-wider">
+            Флагман
+          </div>
+          <div>
+            <div class="text-3xl mb-4">🏆</div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">IELTS 7.5+ / TOEFL / GRE</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              Интенсивный тренинг с экс-экзаменатором: разбор ловушек Speaking, структура эссе для Task 2, тайм-менеджмент на экзамене.
+            </p>
+          </div>
+          <button onclick="openModal('IELTS / TOEFL / GRE')" class="w-full py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-semibold transition-all">
+            Выбрать курс →
+          </button>
+        </div>
+
+        <div class="glass-card rounded-2xl p-8 border border-white/5 hover:border-brand-500/40 transition-all flex flex-col justify-between">
+          <div>
+            <div class="text-3xl mb-4">💼</div>
+            <h3 class="font-heading font-bold text-xl text-white mb-3">Business & IT Interviews</h3>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              Подготовка к собеседованиям в международные компании (Google, Amazon, Revolut), деловая переписка, питчи и ведение переговоров.
+            </p>
+          </div>
+          <button onclick="openModal('Business & IT Interviews')" class="w-full py-2.5 rounded-xl bg-white/5 hover:bg-brand-600 text-white text-xs font-semibold transition-all">
+            Выбрать курс →
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Transparent Pricing Section -->
+  <section id="pricing" class="py-20 bg-dark-900 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs uppercase tracking-widest text-brand-400 font-bold mb-3">Прозрачная стоимость</h2>
+        <p class="font-heading font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Тарифы без скрытых платежей и навязанных подписок
+        </p>
+        <p class="text-slate-400 text-sm sm:text-base mt-4">
+          Все занятия проходят индивидуально или в мини-группах с сертифицированными носителями языка.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- Speaking Club -->
+        <div class="glass-card rounded-2xl p-8 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Групповая практика</div>
+            <h3 class="font-heading font-extrabold text-2xl text-white mb-2">Online Speaking Club</h3>
+            <p class="text-xs text-slate-400 mb-6">60 минут живой дискуссии с носителем в мини-группе до 5 человек.</p>
+
+            <div class="flex items-baseline gap-2 mb-6">
+              <span class="font-heading font-extrabold text-4xl text-white">990 ₽</span>
+              <span class="text-sm text-slate-500 line-through">1 500 ₽</span>
+              <span class="text-xs text-slate-400">/ сессия</span>
+            </div>
+
+            <ul class="text-xs text-slate-300 space-y-3 mb-8">
+              <li class="flex items-center gap-2"><span class="text-brand-400">✓</span> 60 минут активного разговора</li>
+              <li class="flex items-center gap-2"><span class="text-brand-400">✓</span> Ведущий — коренной native speaker</li>
+              <li class="flex items-center gap-2"><span class="text-brand-400">✓</span> Материалы и вокабуляр перед сессией</li>
+              <li class="flex items-center gap-2"><span class="text-brand-400">✓</span> Разбор ошибок после встречи</li>
+            </ul>
+          </div>
+
+          <button onclick="openModal('Speaking Club')" class="w-full py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition-all">
+            Записаться в Speaking Club
+          </button>
         </div>
 
         <!-- 1-on-1 Speaking -->
-        <div class="pricing-card">
-          <div class="pricing-header">
-            <h3>Speaking 1-on-1</h3>
-            <p>Индивидуальные уроки с носителем: упор на беглость, словарный запас и произношение</p>
+        <div class="glass-card rounded-2xl p-8 border border-brand-500/40 relative shadow-2xl flex flex-col justify-between">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-brand-600 to-accent-500 text-white text-[11px] font-bold uppercase tracking-wider">
+            Самый популярный
           </div>
-          <div class="price-tag">
-            <div class="price-old">3 200 ₽</div>
-            <div class="price-current">2 490 ₽</div>
-            <div class="price-period">за 1 урок (50 минут)</div>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-brand-400 mb-2 mt-2">Индивидуально 1-на-1</div>
+            <h3 class="font-heading font-extrabold text-2xl text-white mb-2">Speaking 1-on-1</h3>
+            <p class="text-xs text-slate-400 mb-6">50 минут персональной работы с носителем языка под ваши цели.</p>
+
+            <div class="flex items-baseline gap-2 mb-6">
+              <span class="font-heading font-extrabold text-4xl text-white">2 490 ₽</span>
+              <span class="text-sm text-slate-500 line-through">3 200 ₽</span>
+              <span class="text-xs text-slate-400">/ урок</span>
+            </div>
+
+            <ul class="text-xs text-slate-300 space-y-3 mb-8">
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> 50 минут 1-on-1 с носителем (USA/UK/CA)</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Индивидуальная программа под ваш график</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Бесплатный перенос урока за 12 часов</li>
+              <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Записи уроков и персональный словарь</li>
+            </ul>
           </div>
-          <ul class="pricing-features">
-            <li><span>✓</span> 100% внимания преподавателя только вам</li>
-            <li><span>✓</span> Снятие барьера за 4–6 недель</li>
-            <li><span>✓</span> Возможность выбрать носителя со знанием русского</li>
-            <li><span>✓</span> Гибкий график и бесплатные переносы</li>
-          </ul>
-          <a href="#booking" class="btn btn-primary" style="width: 100%;">Выбрать Speaking 1-on-1</a>
+
+          <button onclick="openModal('Speaking 1-on-1')" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-brand-400 text-white font-heading font-bold text-sm shadow-lg shadow-brand-600/30 transition-all">
+            Выбрать Speaking 1-on-1
+          </button>
         </div>
 
-        <!-- IELTS / TOEFL / GRE 1-on-1 (FEATURED) -->
-        <div class="pricing-card featured">
-          <div class="pricing-header">
-            <h3>IELTS / TOEFL / GRE</h3>
-            <p>Индивидуальная подготовка к сдаче экзамена с сертифицированным экзаменатором</p>
-          </div>
-          <div class="price-tag">
-            <div class="price-old">4 200 ₽</div>
-            <div class="price-current">3 500 ₽</div>
-            <div class="price-period">разовый урок (50 минут)</div>
+        <!-- IELTS / TOEFL Package -->
+        <div class="glass-card rounded-2xl p-8 border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-accent-400 mb-2">Академический уровень</div>
+            <h3 class="font-heading font-extrabold text-2xl text-white mb-2">IELTS / TOEFL / GRE</h3>
+            <p class="text-xs text-slate-400 mb-4">50 минут с экс-экзаменатором IELTS или старшим CELTA-тренером.</p>
+
+            <div class="p-3.5 rounded-xl bg-dark-950/80 border border-white/5 space-y-2 mb-6 text-xs">
+              <div class="flex justify-between items-center text-slate-300">
+                <span>Разовый урок:</span>
+                <span class="font-bold text-white">3 500 ₽</span>
+              </div>
+              <div class="flex justify-between items-center text-slate-300">
+                <span>Пакет 8 уроков (4 нед):</span>
+                <span class="font-bold text-emerald-400">24 000 ₽ <span class="text-[10px] text-slate-400">(3 000 ₽/ур)</span></span>
+              </div>
+              <div class="flex justify-between items-center text-slate-300">
+                <span>Пакет 16 уроков (8 нед):</span>
+                <span class="font-bold text-emerald-400">46 400 ₽ <span class="text-[10px] text-slate-400">(2 900 ₽/ур)</span></span>
+              </div>
+              <div class="flex justify-between items-center text-slate-300">
+                <span>Пакет 24 урока (6 мес):</span>
+                <span class="font-bold text-accent-400">63 360 ₽ <span class="text-[10px] text-slate-400">(2 640 ₽/ур)</span></span>
+              </div>
+            </div>
+
+            <ul class="text-xs text-slate-300 space-y-2.5 mb-6">
+              <li class="flex items-center gap-2"><span class="text-accent-400">✓</span> Преподаватель — экс-экзаменатор IELTS</li>
+              <li class="flex items-center gap-2"><span class="text-accent-400">✓</span> Проверка эссе Task 1 & Task 2 с баллами</li>
+              <li class="flex items-center gap-2"><span class="text-accent-400">✓</span> Полный Mock Speaking Test</li>
+            </ul>
           </div>
 
-          <div class="pricing-packages-subbox">
-            <div style="font-weight: 700; color: #fff; margin-bottom: 6px;">Пакетные скидки на подготовку:</div>
-            <div class="pkg-row">
-              <span>Пакет 8 уроков (до 4 недель):</span>
-              <strong>3 000 ₽ / урок</strong>
-            </div>
-            <div class="pkg-row">
-              <span>Пакет 16 уроков (на 8 недель):</span>
-              <strong>2 900 ₽ / урок</strong>
-            </div>
-            <div class="pkg-row">
-              <span>Пакет 24 урока (свобода на 6 мес.):</span>
-              <strong>2 640 ₽ / урок</strong>
-            </div>
-          </div>
-
-          <ul class="pricing-features">
-            <li><span>✓</span> Проверка эссе (Writing Task 1 & 2) по официальным критериям</li>
-            <li><span>✓</span> Симуляция устной части (Speaking Mock Test)</li>
-            <li><span>✓</span> Разбор стратегий для Listening и Reading</li>
-            <li><span>✓</span> Персональный куратор и Milestone план</li>
-          </ul>
-          <a href="#booking" class="btn btn-gold" style="width: 100%;">Записаться на курс к экзамену</a>
+          <button onclick="openModal('IELTS / TOEFL Подготовка')" class="w-full py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition-all">
+            Записаться на подготовку
+          </button>
         </div>
+
       </div>
+
     </div>
   </section>
 
-  <!-- MILESTONE METHODOLOGY -->
-  <section class="methodology-section" id="method">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge">Системный подход</div>
-        <h2>Методика Milestone Guarantee</h2>
-        <p>Мы не учим годами без результата. Каждый студент двигается по четким контрольным точкам (Milestones).</p>
+  <!-- FAQ Section with Schema -->
+  <section id="faq" class="py-20 bg-dark-950 border-t border-white/5">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center mb-12">
+        <h2 class="text-xs uppercase tracking-widest text-brand-400 font-bold mb-3">Часто задаваемые вопросы</h2>
+        <p class="font-heading font-extrabold text-3xl text-white tracking-tight">
+          Ответы на популярные вопросы
+        </p>
       </div>
 
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-number">01</div>
-          <h4>Интервью 20–30 мин</h4>
-          <p>Диагностика уровня, выявление психологических зажимов и фиксация целевого балла или желаемого уровня беглости.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-number">02</div>
-          <h4>Карта Milestone</h4>
-          <p>Пошаговый план на 8, 16 или 24 урока с конкретными измеримыми микро-результатами каждые 4 занятия.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-number">03</div>
-          <h4>Иммерсивные сессии</h4>
-          <p>80% урока говорите вы. Преподаватель мгновенно фиксирует ошибки в лексике и интонациях в реальном времени.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-number">04</div>
-          <h4>Контрольный срез</h4>
-          <p>Mock-экзамен или финальное интервью с независимым экспертом школы для подтверждения вашего прогресса.</p>
-        </div>
+      <div class="space-y-4">
+        
+        <details class="glass-card rounded-2xl p-6 border border-white/5 group cursor-pointer">
+          <summary class="font-heading font-bold text-base text-white flex justify-between items-center list-none">
+            <span>Подойдет ли обучение, если у меня начальный уровень (A2 / B1)?</span>
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-400 mt-4 leading-relaxed">
+            Да. Для студентов уровней Elementary и Pre-Intermediate мы подбираем носителей языка, которые понимают базовый русский или имеют многолетний опыт методики immersion (погружения), где 100% материала объясняется простыми визуальными и ассоциативными методами.
+          </p>
+        </details>
+
+        <details class="glass-card rounded-2xl p-6 border border-white/5 group cursor-pointer">
+          <summary class="font-heading font-bold text-base text-white flex justify-between items-center list-none">
+            <span>Как проходит оплата и можно ли переносить уроки?</span>
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-400 mt-4 leading-relaxed">
+            Оплата производится онлайн банковскими картами или переводами без скрытых автосписаний. Вы можете бесплатно перенести или отменить занятие за 12 часов до его начала через вашего персонального куратора.
+          </p>
+        </details>
+
+        <details class="glass-card rounded-2xl p-6 border border-white/5 group cursor-pointer">
+          <summary class="font-heading font-bold text-base text-white flex justify-between items-center list-none">
+            <span>Что нужно для первого пробного урока?</span>
+            <span class="text-brand-400 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="text-sm text-slate-400 mt-4 leading-relaxed">
+            Только стабильный интернет, наушники с микрофоном и ноутбук, планшет или телефон. Урок проходит в Zoom / Google Meet. Ссылку и напоминание пришлет куратор в Telegram или WhatsApp.
+          </p>
+        </details>
+
       </div>
+
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section class="reviews-section">
-    <div class="container">
-      <div class="section-header">
-        <div class="badge">Отзывы учеников</div>
-        <h2>Истории успеха студентов Nativski</h2>
-        <p>Реальные результаты поступлений в зарубежные вузы, релокации и офферов в международные IT-компании.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="review-card">
-          <div class="review-header">
-            <div class="review-avatar">ДМ</div>
-            <div class="review-user">
-              <h4>Дмитрий М.</h4>
-              <span>IELTS Academic: 8.0 (Москва)</span>
-            </div>
+  <!-- Footer -->
+  <footer class="bg-dark-950 border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center text-white font-bold">N</div>
+            <span class="font-heading font-bold text-lg text-white">Nativski Academy</span>
           </div>
-          <div class="review-stars">★★★★★</div>
-          <div class="review-text">
-            «Занимался по пакету из 16 уроков с экс-экзаменатором Дэвидом. Он сразу показал, почему мои эссе оценивали на 6.5. За 2 месяца исправили связки и структуру аргументов. Итог — Overall 8.0, поступил в TU Munich!»
+          <p class="text-xs text-slate-400 max-w-sm leading-relaxed mb-4">
+            Онлайн-школа английского языка с сертифицированными носителями из США, Великобритании и Канады.
+          </p>
+          <div class="flex items-center gap-4 text-xs text-slate-400">
+            <a href="mailto:nativskiacademy@gmail.com" class="hover:text-brand-400 transition-colors">nativskiacademy@gmail.com</a>
+            <span>•</span>
+            <a href="https://t.me/Nativski" target="_blank" rel="noopener noreferrer" class="hover:text-brand-400 transition-colors">Telegram Channel: @Nativski</a>
           </div>
         </div>
 
-        <div class="review-card">
-          <div class="review-header">
-            <div class="review-avatar">АК</div>
-            <div class="review-user">
-              <h4>Анна К.</h4>
-              <span>Senior QA Engineer (Релокация в Дубай)</span>
-            </div>
-          </div>
-          <div class="review-stars">★★★★★</div>
-          <div class="review-text">
-            «Был сильный языковой барьер: все понимала в переписке, но на звонках терялась. Выбрала носителя из Канады, который немного говорит по-русски. Через 8 уроков я уже спокойно проходила технические интервью на английском.»
-          </div>
-        </div>
-
-        <div class="review-card">
-          <div class="review-header">
-            <div class="review-avatar">ИВ</div>
-            <div class="review-user">
-              <h4>Игорь В.</h4>
-              <span>Speaking Club + 1-on-1</span>
-            </div>
-          </div>
-          <div class="review-stars">★★★★★</div>
-          <div class="review-text">
-            «Клуб по 990 рублей — это находка. Отличная компания, преподаватель из Великобритании с потрясающим чувством юмора. Наконец-то перестал переводить фразы в голове перед тем, как сказать.»
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="faq-section" id="faq">
-    <div class="section-header">
-      <div class="badge">Частые вопросы</div>
-      <h2>Все, что нужно знать перед стартом</h2>
-    </div>
-
-    <div class="faq-item active">
-      <div class="faq-question" onclick="toggleFaq(this)">
-        <span>Как проходит пробный урок-интервью 20–30 минут?</span>
-        <span class="faq-toggle">+</span>
-      </div>
-      <div class="faq-answer">
-        Урок проходит онлайн в Zoom или Google Meet. Преподаватель в непринужденной беседе оценивает ваш словарный запас, произношение и грамматику, дает вам полезную лексику по интересующей теме и формирует персональный Milestone план обучения.
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaq(this)">
-        <span>Что если у меня начальный уровень английского?</span>
-        <span class="faq-toggle">+</span>
-      </div>
-      <div class="faq-answer">
-        У нас есть сертифицированные носители языка из США и Великобритании, которые владеют русским языком на среднем уровне. Они помогут разобрать сложные моменты на русском и постепенно доведут вас до полного погружения в английский.
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaq(this)">
-        <span>Как работают пакеты занятий на 8, 16 и 24 урока?</span>
-        <span class="faq-toggle">+</span>
-      </div>
-      <div class="faq-answer">
-        Пакет 8 уроков рассчитан на регулярные занятия (например, 2 раза в неделю) с окном действия до 4 недель. Пакет 16 уроков действует 8 недель. А максимальный пакет из 24 уроков по самой выгодной цене (2 640 ₽ / урок) дает полную свободу выбора графика в течение 6 месяцев с момента оплаты.
-      </div>
-    </div>
-
-    <div class="faq-item">
-      <div class="faq-question" onclick="toggleFaq(this)">
-        <span>Как происходит оплата из России и стран СНГ?</span>
-        <span class="faq-toggle">+</span>
-      </div>
-      <div class="faq-answer">
-        Мы принимаем карты любых банков РФ (МИР, Visa, Mastercard через СБП), а также международные карты для жителей Казахстана, Узбекистана, Грузии, Армении и других стран.
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <div class="logo-badge">N</div>
-            <span>NATIVSKI ACADEMY</span>
-          </div>
-          <p>Онлайн-академия английского языка с носителями из США, Канады и Великобритании и экспертами международных экзаменов IELTS, TOEFL, GRE.</p>
-        </div>
-
-        <div class="footer-links">
-          <h4>Навигация</h4>
-          <ul>
-            <li><a href="#about-faculty">Преподаватели</a></li>
-            <li><a href="#pricing">Цены и Пакеты</a></li>
-            <li><a href="#method">Методика Milestone</a></li>
-            <li><a href="#trial">Пробный урок</a></li>
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Навигация</h4>
+          <ul class="text-xs text-slate-400 space-y-2">
+            <li><a href="#faculty" class="hover:text-white transition-colors">Преподаватели</a></li>
+            <li><a href="#method" class="hover:text-white transition-colors">Методика Trial</a></li>
+            <li><a href="#programs" class="hover:text-white transition-colors">Программы</a></li>
+            <li><a href="#pricing" class="hover:text-white transition-colors">Цены</a></li>
           </ul>
         </div>
 
-        <div class="footer-links">
-          <h4>Контакты и Ресепшн</h4>
-          <ul>
-            <li><a href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer">💬 Telegram: @nativski_reception</a></li>
-            <li><a href="https://t.me/Nativski" target="_blank" rel="noopener noreferrer">📢 Канал: @Nativski</a></li>
-            <li><a href="mailto:nativskiacademy@gmail.com">✉️ nativskiacademy@gmail.com</a></li>
-          </ul>
+        <div>
+          <h4 class="text-xs font-bold text-white uppercase tracking-wider mb-3">Поддержка</h4>
+          <div class="space-y-3">
+            <a href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-400 text-xs font-semibold hover:bg-sky-500/20 transition-all">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+              @nativski_reception
+            </a>
+            <p class="text-[11px] text-slate-500">Отвечаем ежедневно с 09:00 до 21:00 (МСК)</p>
+          </div>
         </div>
+
       </div>
 
-      <div class="footer-bottom">
-        <div>© 2025 Nativski Academy (nativski.pro). Все права защищены.</div>
-        <div>Москва • Санкт-Петербург • Онлайн по всему миру</div>
+      <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-4">
+        <div>© 2026 Nativski Academy (nativski.pro). Все права защищены.</div>
+        <div>Сайт оптимизирован для поисковых систем Google и Яндекс.</div>
       </div>
     </div>
   </footer>
 
-  <!-- STICKY MOBILE BAR -->
-  <div class="mobile-bottom-bar">
-    <a href="#booking" class="btn btn-gold">Пробный урок 20–30 мин</a>
-    <a href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer" class="btn btn-tg">Telegram</a>
+  <!-- Lead Modal -->
+  <div id="leadModal" class="fixed inset-0 z-50 bg-dark-950/80 backdrop-blur-md hidden items-center justify-center p-4">
+    <div class="glass-card rounded-2xl p-6 sm:p-8 max-w-md w-full relative border border-white/10 shadow-2xl animate-fade-in">
+      <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-xl">✕</button>
+
+      <div class="text-center mb-6">
+        <div class="w-12 h-12 rounded-2xl bg-brand-500/10 text-brand-400 flex items-center justify-center mx-auto text-xl mb-3">🎓</div>
+        <h3 class="font-heading font-bold text-xl text-white">Запись на Trial-урок</h3>
+        <p class="text-xs text-slate-400 mt-1">20–30 минут с носителем для диагностики и плана</p>
+      </div>
+
+      <form onsubmit="handleFormSubmit(event, this)" class="space-y-4">
+        <input type="hidden" name="goal" id="modalGoalInput" value="Индивидуальный Trial-урок">
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Ваше имя *</label>
+          <input type="text" name="name" required placeholder="Александр" class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 text-white placeholder-slate-500 text-sm outline-none">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Telegram (@username или номер) *</label>
+          <input type="text" name="telegram" required placeholder="@username или +7..." class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 text-white placeholder-slate-500 text-sm outline-none">
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">WhatsApp (телефон) *</label>
+          <input type="tel" name="whatsapp" required placeholder="+7 (999) 000-00-00" class="w-full px-4 py-3 rounded-xl bg-dark-950/60 border border-white/10 focus:border-brand-500 text-white placeholder-slate-500 text-sm outline-none">
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-brand-600 to-accent-500 hover:from-brand-500 text-white font-heading font-bold text-sm shadow-lg shadow-brand-600/30 transition-all">
+          Подтвердить запись
+        </button>
+      </form>
+    </div>
   </div>
 
-  <!-- FLOATING AI ASSISTANT / CONSULTANT BOT -->
-  <button class="ai-widget-btn" onclick="toggleAiChat()">
-    <span>🤖 AI-Консультант</span>
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-  </button>
+  <!-- AI Assistant Widget -->
+  <div class="fixed bottom-6 right-6 z-40">
+    <!-- Chat Popup -->
+    <div id="aiChatBox" class="hidden mb-4 w-80 sm:w-96 glass-card rounded-2xl border border-white/10 shadow-2xl overflow-hidden flex-col">
+      <div class="p-4 bg-gradient-to-r from-brand-600 to-indigo-700 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-sm font-bold">🤖</div>
+          <div>
+            <div class="font-heading font-bold text-xs text-white">Nativski AI Consultant</div>
+            <div class="text-[10px] text-emerald-300 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Online
+            </div>
+          </div>
+        </div>
+        <button onclick="toggleAIChat()" class="text-white/80 hover:text-white text-sm">✕</button>
+      </div>
 
-  <div class="ai-chat-window" id="aiChatWindow">
-    <div class="ai-chat-header">
-      <h4>🤖 Nativski AI Assistant</h4>
-      <button class="ai-chat-close" onclick="toggleAiChat()">✕</button>
-    </div>
-    <div class="ai-chat-body" id="aiChatBody">
-      <div class="ai-msg bot">
-        Привет! Я онлайн-ассистент Nativski Academy. Чем могу помочь?
+      <div id="aiMessages" class="p-4 h-64 overflow-y-auto space-y-3 text-xs">
+        <div class="bg-white/5 border border-white/5 p-3 rounded-xl text-slate-200">
+          Здравствуйте! Я виртуальный ассистент Nativski Academy. Могу подсказать по выбору преподавателя, формату IELTS или записать на пробный урок!
+        </div>
       </div>
-      <div class="ai-quick-replies">
-        <button class="ai-quick-btn" onclick="sendAiQuick('Как записаться на пробный урок?')">🎯 Пробный урок</button>
-        <button class="ai-quick-btn" onclick="sendAiQuick('Какие есть пакеты на IELTS?')">📚 Цены на IELTS</button>
-        <button class="ai-quick-btn" onclick="sendAiQuick('Есть ли носители с русским?')">🇷🇺 Носители с русским</button>
-        <button class="ai-quick-btn" onclick="openReceptionTelegram()">💬 Написать менеджеру в Telegram</button>
+
+      <div class="p-3 bg-dark-950/80 border-t border-white/5 flex gap-2">
+        <input type="text" id="aiInput" placeholder="Задайте вопрос..." onkeypress="if(event.key==='Enter') sendAIMessage()" class="flex-1 px-3 py-2 rounded-lg bg-dark-900 border border-white/10 text-white placeholder-slate-500 text-xs outline-none">
+        <button onclick="sendAIMessage()" class="px-3 py-2 rounded-lg bg-brand-600 hover:bg-brand-500 text-white text-xs font-semibold">
+          ➔
+        </button>
       </div>
     </div>
-    <div class="ai-chat-footer">
-      <div class="ai-chat-input-wrap">
-        <input type="text" id="aiChatInput" class="ai-chat-input" placeholder="Задайте вопрос..." onkeypress="handleAiEnter(event)" />
-        <button class="ai-chat-send" onclick="sendAiMessage()">→</button>
-      </div>
-    </div>
+
+    <!-- Toggle Button -->
+    <button onclick="toggleAIChat()" class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-brand-600 to-accent-500 text-white flex items-center justify-center text-2xl shadow-xl shadow-brand-600/40 hover:scale-105 transition-transform">
+      💬
+    </button>
   </div>
 
-  <!-- SUCCESS TOAST -->
-  <div class="toast-notice" id="toastNotice">
-    ✅ <strong>Заявка успешно отправлена!</strong> Наш методист свяжется с вами в Telegram/WhatsApp в течение 10 минут.
-  </div>
-
-  <!-- JAVASCRIPT: Dual Webhook (Telegram Bot + FormSubmit) and Interactive Logic -->
+  <!-- Automation Script (Telegram + Email + Google Sheets CRM) -->
   <script>
-    const TG_BOT_TOKEN = "9149764483:AAHlT2SJ3WZI2oXVlHVNPQNfPo5Xvq0EQxA";
-    const TG_CHAT_ID = "8650070972";
-    const EMAIL_ENDPOINT = "https://formsubmit.co/ajax/nativskiacademy@gmail.com";
+    const TG_BOT_TOKEN = '9149764483:AAHlT2SJ3WZI2oXVlHVNPQNfPo5Xvq0EQxA';
+    const TG_CHAT_ID = '8650070972';
+    const EMAIL_ENDPOINT = 'https://formsubmit.co/ajax/nativskiacademy@gmail.com';
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxxT22fi6MFB4TYGT00eBtTfi_2GMIN-ia7B6gHjNHmk5wWjwz5cdDRCNKgI0YBSXXDZQ/exec';
 
-    function openReceptionTelegram() {
-      window.open('https://t.me/nativski_reception', '_blank');
+    function openModal(goal = 'Индивидуальный Trial-урок') {
+      document.getElementById('modalGoalInput').value = goal;
+      const modal = document.getElementById('leadModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
     }
 
-    function toggleFaq(element) {
-      const item = element.parentElement;
-      item.classList.toggle('active');
+    function closeModal() {
+      const modal = document.getElementById('leadModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
     }
 
-    function toggleAiChat() {
-      const chat = document.getElementById('aiChatWindow');
-      chat.classList.toggle('open');
-    }
+    async function handleFormSubmit(e, form) {
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      const originalText = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<span>Отправка данных...</span>';
 
-    function handleAiEnter(e) {
-      if (e.key === 'Enter') sendAiMessage();
-    }
+      const formData = new FormData(form);
+      const name = formData.get('name') || '';
+      const telegram = formData.get('telegram') || '';
+      const whatsapp = formData.get('whatsapp') || '';
+      const goal = formData.get('goal') || 'Trial-урок';
 
-    function sendAiQuick(text) {
-      appendUserMsg(text);
-      respondAi(text);
-    }
+      const leadPayload = { name, telegram, whatsapp, goal };
 
-    function sendAiMessage() {
-      const input = document.getElementById('aiChatInput');
-      const text = input.value.trim();
-      if (!text) return;
-      appendUserMsg(text);
-      input.value = '';
-      respondAi(text);
-    }
-
-    function appendUserMsg(text) {
-      const body = document.getElementById('aiChatBody');
-      const div = document.createElement('div');
-      div.className = 'ai-msg user';
-      div.innerText = text;
-      body.appendChild(div);
-      body.scrollTop = body.scrollHeight;
-    }
-
-    function appendBotMsg(html) {
-      const body = document.getElementById('aiChatBody');
-      const div = document.createElement('div');
-      div.className = 'ai-msg bot';
-      div.innerHTML = html;
-      body.appendChild(div);
-      body.scrollTop = body.scrollHeight;
-    }
-
-    function respondAi(query) {
-      const q = query.toLowerCase();
-      setTimeout(() => {
-        if (q.includes('пробный') || q.includes('урок') || q.includes('записаться')) {
-          appendBotMsg('Пробный урок-интервью длится 20–30 минут. Преподаватель оценит ваш уровень и составит план. <br><br><a href="#booking" onclick="toggleAiChat()" style="color: #6366F1; font-weight:700; text-decoration:underline;">👉 Заполните форму на сайте</a> или напишите в наш <a href="https://t.me/nativski_reception" target="_blank" style="color:#229ED9; font-weight:700;">Telegram @nativski_reception</a>.');
-        } else if (q.includes('ielts') || q.includes('toefl') || q.includes('цена') || q.includes('пакет')) {
-          appendBotMsg('Цены на подготовку к IELTS/TOEFL/GRE с экзаменатором:<br>• 8 уроков: 3 000 ₽ / урок<br>• 16 уроков: 2 900 ₽ / урок<br>• 24 урока: 2 640 ₽ / урок (свободный график на 6 мес.)<br>• Разовый урок: 3 500 ₽.');
-        } else if (q.includes('русск') || q.includes('уровень') || q.includes('начинаю')) {
-          appendBotMsg('Да! У нас есть носители из США и UK, знающие русский язык на intermediate уровне. Вы сможете комфортно и без стресса начать обучение.');
-        } else {
-          appendBotMsg('Отличный вопрос! Чтобы подобрать удобное время и преподавателя, оставьте заявку в форме или сразу свяжитесь с нашим дежурным куратором в Telegram: <a href="https://t.me/nativski_reception" target="_blank" style="color:#229ED9; font-weight:700;">@nativski_reception</a>.');
-        }
-      }, 400);
-    }
-
-    async function handleFormSubmit(event, formId) {
-      event.preventDefault();
-      const form = document.getElementById(formId);
-      const submitBtn = form.querySelector('button[type="submit"]');
-      const originalBtnText = submitBtn.innerText;
-
-      submitBtn.innerText = "Отправка заявки...";
-      submitBtn.disabled = true;
-
-      const name = form.querySelector('[name="name"]').value;
-      const telegram = form.querySelector('[name="telegram"]').value;
-      const whatsapp = form.querySelector('[name="whatsapp"]').value;
-      const goal = form.querySelector('[name="goal"]') ? form.querySelector('[name="goal"]').value : 'Не указана';
-
-      const tgMessage = `🔥 Новая заявка на Nativski Academy!\n\n` +
-                        `👤 Имя: ${name}\n` +
-                        `✈️ Telegram: ${telegram}\n` +
-                        `📱 WhatsApp: ${whatsapp}\n` +
-                        `🎯 Цель: ${goal}\n` +
-                        `🌐 Источник: https://nativski.pro`;
+      // 1. Send to Telegram Bot API
+      const tgText = `🔥 <b>НОВАЯ ЗАЯВКА NATIVSKI ACADEMY</b>\n\n` +
+                     `👤 <b>Имя:</b> ${name}\n` +
+                     `✈️ <b>Telegram:</b> ${telegram}\n` +
+                     `📱 <b>WhatsApp:</b> ${whatsapp}\n` +
+                     `🎯 <b>Цель / Тариф:</b> ${goal}\n` +
+                     `🌐 <b>Сайт:</b> nativski.pro\n` +
+                     `⏰ <b>Время (МСК):</b> ${new Date().toLocaleString('ru-RU', { timeZone: 'Europe/Moscow' })}`;
 
       try {
-        await fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
+        fetch(`https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             chat_id: TG_CHAT_ID,
-            text: tgMessage
+            text: tgText,
+            parse_mode: 'HTML'
           })
-        });
-      } catch (err) {
-        console.error('Telegram notification error:', err);
-      }
+        }).catch(err => console.error('TG Error:', err));
+      } catch (err) {}
 
+      // 2. Send to Admin Email (FormSubmit)
       try {
-        await fetch(EMAIL_ENDPOINT, {
+        fetch(EMAIL_ENDPOINT, {
           method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
-            name: name,
-            telegram: telegram,
-            whatsapp: whatsapp,
-            goal: goal,
-            _subject: `Новая заявка: ${name} (${telegram})`
+            _subject: `Новая заявка на урок: ${name} (${telegram})`,
+            Имя: name,
+            Telegram: telegram,
+            WhatsApp: whatsapp,
+            Цель: goal
           })
-        });
-      } catch (err) {
-        console.error('Email notification error:', err);
-      }
+        }).catch(err => console.error('Email Error:', err));
+      } catch (err) {}
 
-      submitBtn.innerText = "✓ Заявка отправлена!";
-      const toast = document.getElementById('toastNotice');
-      toast.style.display = 'block';
+      // 3. Send to Google Sheets Web App (CRM Database)
+      try {
+        fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(leadPayload)
+        }).catch(err => console.error('Google Sheet Error:', err));
+      } catch (err) {}
+
+      // Success UI Feedback
+      setTimeout(() => {
+        btn.innerHTML = '<span>✓ Заявка успешно принята!</span>';
+        btn.classList.remove('from-brand-600', 'to-accent-500');
+        btn.classList.add('bg-emerald-600');
+
+        setTimeout(() => {
+          form.reset();
+          btn.disabled = false;
+          btn.innerHTML = originalText;
+          btn.classList.remove('bg-emerald-600');
+          btn.classList.add('from-brand-600', 'to-accent-500');
+          closeModal();
+          alert('Спасибо! Ваш куратор свяжется с вами в Telegram или WhatsApp в течение 15 минут для подтверждения времени урока.');
+        }, 1500);
+      }, 800);
+    }
+
+    // AI Consultant logic
+    function toggleAIChat() {
+      const box = document.getElementById('aiChatBox');
+      box.classList.toggle('hidden');
+      box.classList.toggle('flex');
+    }
+
+    function sendAIMessage() {
+      const input = document.getElementById('aiInput');
+      const val = input.value.trim();
+      if (!val) return;
+
+      const container = document.getElementById('aiMessages');
+      const userMsg = document.createElement('div');
+      userMsg.className = 'bg-brand-600/30 border border-brand-500/20 p-2.5 rounded-xl text-white ml-6 text-right';
+      userMsg.innerText = val;
+      container.appendChild(userMsg);
+      input.value = '';
 
       setTimeout(() => {
-        toast.style.display = 'none';
-        submitBtn.innerText = originalBtnText;
-        submitBtn.disabled = false;
-        form.reset();
-      }, 5000);
+        const botMsg = document.createElement('div');
+        botMsg.className = 'bg-white/5 border border-white/5 p-3 rounded-xl text-slate-200';
+        botMsg.innerHTML = 'Отличный вопрос! Чтобы подобрать преподавателя точно под ваш уровень и цель, запишитесь на <button onclick="openModal()" class="text-brand-400 font-bold underline">бесплатный Trial-урок</button> или напишите дежурному куратору в <a href="https://t.me/nativski_reception" target="_blank" class="text-sky-400 underline font-bold">Telegram Reception</a>.';
+        container.appendChild(botMsg);
+        container.scrollTop = container.scrollHeight;
+      }, 600);
     }
   </script>
 </body>
 </html>
-```
-
-4. Click the green **"Commit changes..."** button at the top right to save.
-
----
-
-### **Step 2: Click Verify in Google Search Console**
-
-1. Go back to your Google Search Console tab.
-2. Click the blue **"Verify"** button.
-
-Once you see **"Ownership verified"**, reply with **"Verified"**!

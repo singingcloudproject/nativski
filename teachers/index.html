@@ -37,7 +37,7 @@
 <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 
-<link rel="stylesheet" href="/styles.css?v=1.0.1">
+<link rel="stylesheet" href="/styles.css?v=1.0.2">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"EducationalOrganization","@id":"https://nativski.pro/#org","name":"Nativski Academy","alternateName":"Nativski","url":"https://nativski.pro/","logo":"https://nativski.pro/assets/img/icon-512.png","image":"https://nativski.pro/assets/img/og-cover.jpg","description":"Онлайн-школа английского языка с преподавателями-носителями из США, Великобритании и Канады.","email":"nativskiacademy@gmail.com","sameAs":["https://t.me/Nativski","https://t.me/nativski_reception"],"address":{"@type":"PostalAddress","addressCountry":"RU"},"areaServed":{"@type":"Country","name":"Россия"},"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"nativskiacademy@gmail.com","availableLanguage":["ru","en"]}},{"@type":"WebSite","@id":"https://nativski.pro/#website","url":"https://nativski.pro/","name":"Nativski Academy","inLanguage":"ru-RU","publisher":{"@id":"https://nativski.pro/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Можно ли выбрать преподавателя самому?","acceptedAnswer":{"@type":"Answer","text":"Куратор предложит преподавателя под вашу цель и уровень. Если после пробного урока вам некомфортно, скажите об этом: подберём другого."}},{"@type":"Question","name":"Все преподаватели говорят по-русски?","acceptedAnswer":{"@type":"Answer","text":"Нет. Часть преподавателей говорит по-русски на базовом уровне, чтобы помочь на старте. Остальные ведут урок полностью на английском, подстраивая темп под вас."}},{"@type":"Question","name":"Как проверяется произношение?","acceptedAnswer":{"@type":"Answer","text":"На собеседовании и демо-уроке мы слушаем речь: понятность, темп, интонации и естественность. Преподаватель должен говорить так, чтобы вы могли ему подражать."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://nativski.pro/"},{"@type":"ListItem","position":2,"name":"Преподаватели","item":"https://nativski.pro/teachers/"}]}]}</script>
 </head>
 <body>
@@ -101,11 +101,8 @@
       <div><h2 id="lead-title">Записаться на пробный урок</h2><p class="dialog-intro">Оставьте имя и удобный контакт. Куратор уточнит цель и предложит время.</p></div>
       <button class="dialog-close" type="button" aria-label="Закрыть" data-close-dialog><svg class="svg" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     </div>
-    <form class="lead-form" data-lead-form action="https://formsubmit.co/nativskiacademy@gmail.com" method="POST">
+    <form class="lead-form" data-lead-form action="https://nativski-lead-relay.sheida-hb1995.workers.dev/" method="POST">
       <input type="hidden" name="goal" data-goal-input value="Пробный урок">
-      <input type="hidden" name="_subject" value="Заявка с сайта nativski.pro">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
       <div class="hp" aria-hidden="true"><label for="hp-dialog">Не заполняйте</label><input id="hp-dialog" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
       <label class="field"><span>Как вас зовут</span><input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Имя"></label>
       <label class="field"><span>Куда написать</span><select name="channel" required><option value="telegram">Telegram</option><option value="whatsapp">WhatsApp</option><option value="email">Электронная почта</option></select></label>
@@ -116,14 +113,9 @@
       <p class="form-note">Или напишите напрямую в <a href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer">Telegram</a>. Это быстрее.</p>
     </form>
     <div class="form-success">
-      <h3>Заявка готова</h3>
-      <p>Откройте Telegram и отправьте сообщение куратору. Текст заявки уже подготовлен.</p>
-      <pre class="lead-preview" data-lead-preview></pre>
-      <div class="form-success-actions">
-        <a class="btn btn-primary" data-telegram-send href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer">Открыть Telegram</a>
-        <button class="btn btn-ghost" type="button" data-copy-lead>Скопировать текст</button>
-      </div>
-      <p class="form-note"><a data-mailto href="mailto:nativskiacademy@gmail.com">Отправить на почту</a></p>
+      <h3>Заявка отправлена</h3>
+      <p>Спасибо. Куратор получит заявку и свяжется с вами по указанному контакту.</p>
+      <a class="btn btn-ghost" href="https://t.me/nativski_reception" target="_blank" rel="noopener noreferrer">Написать в Telegram сейчас</a>
     </div>
   </div>
 </dialog>
@@ -131,7 +123,7 @@
   <p>Мы используем cookies для аналитики, чтобы понимать, какие страницы полезны. Включить аналитику? <a href="/privacy/">Подробнее</a></p>
   <div class="consent-banner-actions"><button class="btn btn-lime" type="button" data-consent="yes">Разрешить</button><button class="btn btn-ghost btn-quiet" type="button" data-consent="no">Без аналитики</button></div>
 </div>
-<script src="/site-config.js?v=1.0.1"></script>
-<script src="/app.js?v=1.0.1" defer></script>
+<script src="/site-config.js?v=1.0.2"></script>
+<script src="/app.js?v=1.0.2" defer></script>
 </body>
 </html>

@@ -132,54 +132,17 @@
       status.className = 'form-status error';
     }
   }
-  function copyText(text, done) {
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(done).catch(function () { legacyCopy(text, done); });
-    } else {
-      legacyCopy(text, done);
-    }
-  }
-  function legacyCopy(text, done) {
-    var area = document.createElement('textarea');
-    area.value = text;
-    area.setAttribute('readonly', '');
-    area.style.position = 'fixed';
-    area.style.left = '-9999px';
-    document.body.appendChild(area);
-    area.select();
-    try { document.execCommand('copy'); } catch (err) {}
-    document.body.removeChild(area);
-    if (done) done();
-  }
-  function markSent(form, message, tgUrl, mailUrl) {
+  function markSent(form) {
     var success = form.parentElement.querySelector('.form-success');
     form.style.display = 'none';
     if (!success) return;
     success.style.display = 'block';
-    var preview = success.querySelector('[data-lead-preview]');
-    if (preview) preview.textContent = message || '';
-    var tg = success.querySelector('[data-telegram-send]');
-    if (tg && tgUrl) tg.href = tgUrl;
-    var mail = success.querySelector('[data-mailto]');
-    if (mail && mailUrl) mail.href = mailUrl;
     var heading = success.querySelector('h3');
     if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
   }
-  document.addEventListener('click', function (e) {
-    var copy = e.target.closest('[data-copy-lead]');
-    if (!copy) return;
-    var panel = copy.closest('.form-success');
-    var preview = panel && panel.querySelector('[data-lead-preview]');
-    var text = preview ? preview.textContent : '';
-    if (!text) return;
-    var original = copy.textContent;
-    copyText(text, function () {
-      copy.textContent = 'Скопировано';
-      window.setTimeout(function () { copy.textContent = original; }, 2000);
-    });
-  });
   document.querySelectorAll('[data-lead-form]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
+      if (!window.fetch) return;
       e.preventDefault();
       var honeypot = form.querySelector('input[name="_honey"]');
       if (honeypot && honeypot.value) return;
@@ -188,35 +151,38 @@
         showFormError(form, 'Поставьте галочку согласия на обработку данных.');
         return;
       }
+      var btn = form.querySelector('button[type="submit"]');
+      var original = btn ? btn.innerHTML : '';
+      if (btn) { btn.disabled = true; btn.textContent = 'Отправляем'; }
+      var status = form.querySelector('.form-status');
+      if (status) { status.textContent = ''; status.className = 'form-status'; }
       var data = {};
       new FormData(form).forEach(function (value, key) { data[key] = value; });
-      var name = String(data.name || '').trim();
-      var contact = String(data.contact || '').trim();
-      var goal = String(data.goal || 'Пробный урок').trim();
-      var channels = { telegram: 'Telegram', whatsapp: 'WhatsApp', email: 'Электронная почта' };
-      var channel = channels[data.channel] || 'Telegram';
-      var message = [
-        'Заявка с nativski.pro',
-        '',
-        'Имя: ' + name,
-        'Куда написать: ' + channel,
-        'Контакт: ' + contact,
-        'Цель: ' + goal,
-        '',
-        'Согласие на обработку данных: да',
-        'Время: ' + new Date().toLocaleString('ru-RU', { timeZone: 'Europe/Moscow' }) + ' МСК'
-      ].join('\n');
-      var tgUrl = (CFG.telegram || 'https://t.me/nativski_reception') + '?text=' + encodeURIComponent(message);
-      var mailUrl = 'mailto:' + (CFG.email || 'nativskiacademy@gmail.com') +
-        '?subject=' + encodeURIComponent('Заявка с nativski.pro: ' + name) +
-        '&body=' + encodeURIComponent(message);
-      markSent(form, message, tgUrl, mailUrl);
-      copyText(message, function () {});
-      trackGoal('lead_handoff', { goal: goal });
-      try { window.open(tgUrl, '_blank', 'noopener'); } catch (err) {}
-      form.reset();
+      fetch(CFG.formEndpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json().catch(function () { return { ok: true }; });
+      }).then(function () {
+        trackGoal('lead_submit', { goal: data.goal || 'Пробный урок' });
+        markSent(form);
+        form.reset();
+      }).catch(function () {
+        if (btn) { btn.disabled = false; btn.innerHTML = original; }
+        var tg = CFG.telegram || 'https://t.me/nativski_reception';
+        var mail = CFG.email || 'nativskiacademy@gmail.com';
+        showFormError(form, 'Не получилось отправить. Напишите в <a href="' + tg + '">Telegram</a> или на <a href="mailto:' + mail + '">почту</a>.');
+      });
     });
   });
+
+  /* No-JS Worker redirect */
+  if (location.search.indexOf('sent=1') !== -1) {
+    var pageForm = document.querySelector('form[action*="workers.dev"]');
+    if (pageForm) markSent(pageForm);
+  }
 
   /* Track outbound contact clicks */
   document.addEventListener('click', function (e) {

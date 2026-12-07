@@ -1,6 +1,6 @@
-# Nativski Academy, static website
+﻿# Nativski Academy, static website
 
-Published 7 December 2026 at **https://nativski.pro/**. The repository history was reset on the same day to remove an old bot token, so the current commit is the only commit.
+Published 7 December 2026 at **https://nativski.pro/**. The repository history was reset on the same day to remove an old bot token; later content changes are normal commits.
 
 The site is live. The fixes below are still required after launch.
 
@@ -85,5 +85,6 @@ The stylesheet starts with the Hallmark stamp and tokens. Colors and spacing liv
 - Internal links: 14 unique, all 200.
 - Dialog, form success, mobile menu and Escape handling tested.
 - HTML: one H1 per page, unique IDs, valid JSON-LD, canonical and description on every page.
+
 
 

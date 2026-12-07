@@ -1,0 +1,9 @@
+/* Site configuration. Fill the IDs before launch. Leave empty to keep analytics off. */
+window.NATIVSKI_CONFIG = {
+  metricaId: '',        // Yandex Metrica counter number, for example 12345678
+  ga4Id: '',            // Google Analytics 4 measurement ID, for example G-XXXXXXXXXX
+  formEndpoint: 'https://formsubmit.co/ajax/nativskiacademy@gmail.com',
+  telegram: 'https://t.me/nativski_reception',
+  email: 'nativskiacademy@gmail.com',
+  consentKey: 'nativski_consent_v1'
+};

@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /*?utm_
+Disallow: /*?yclid=
+Disallow: /*?gclid=
+
+User-agent: Yandex
+Allow: /
+Disallow: /404.html
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid /
+
+Sitemap: https://nativski.pro/sitemap.xml

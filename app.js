@@ -134,6 +134,8 @@
   }
   function markSent(form) {
     var success = form.parentElement.querySelector('.form-success');
+    var submit = form.querySelector('button[type="submit"]');
+    if (submit) { submit.disabled = false; submit.textContent = 'Отправить заявку'; }
     form.style.display = 'none';
     if (!success) return;
     success.style.display = 'block';

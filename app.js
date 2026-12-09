@@ -139,6 +139,13 @@
     form.style.display = 'none';
     if (!success) return;
     success.style.display = 'block';
+    if (!success.querySelector('[data-pdf-offer]')) {
+      var offer = document.createElement('div');
+      offer.className = 'pdf-offer';
+      offer.setAttribute('data-pdf-offer', '');
+      offer.innerHTML = 'Пока ждёте куратора — заберите бесплатный PDF «50 слов, которые вы, скорее всего, произносите неправильно». <a href="https://t.me/Nativski?utm_source=website&amp;utm_medium=form&amp;utm_campaign=50_slov&amp;utm_content=form_success" target="_blank" rel="noopener noreferrer" data-track="pdf_telegram_click">Открыть PDF в Telegram</a>.';
+      success.appendChild(offer);
+    }
     var heading = success.querySelector('h3');
     if (heading) { heading.setAttribute('tabindex', '-1'); heading.focus(); }
   }
@@ -191,6 +198,8 @@
     var link = e.target.closest('a[href]');
     if (!link) return;
     var href = link.getAttribute('href') || '';
+    var trackName = link.getAttribute('data-track');
+    if (trackName) trackGoal(trackName, { page: location.pathname, href: href });
     if (href.indexOf('t.me/') !== -1) trackGoal('telegram_click', { page: location.pathname });
     else if (href.indexOf('mailto:') === 0) trackGoal('email_click', { page: location.pathname });
   });
